@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>하이래빗 공식 음악 USB 스토어 | 드라이빙 음악 USB · 카페 BGM USB</title>
-  <meta name="description" content="유튜브 알고리듬의 그 음악, 이제 운전할 때 USB로 들으세요! 발매 호수·품번별 드라이빙 음악 USB, 카페·매장 BGM USB 공식 스토어. 수록곡 미리듣기 지원." />
+  <meta name="description"
+    content="요즘 가장 핫한 AI 음악! 이제 차에 USB 꽂고 운전하면서 들으세요! 발매 호수·품번별 드라이빙 음악 USB, 카페·매장 BGM USB 공식 스토어. 수록곡 미리듣기 지원." />
   <link rel="canonical" href="https://high-rabbitltd.com/shop.html" />
   <link rel="stylesheet" href="style.css" />
   <style>
@@ -15,6 +17,7 @@
       text-align: center;
       border-bottom: 2px solid rgba(255, 193, 7, 0.35);
     }
+
     .shop-pill {
       display: inline-block;
       background: rgba(255, 193, 7, 0.16);
@@ -26,6 +29,7 @@
       font-weight: 700;
       margin-bottom: 14px;
     }
+
     .shop-page-hero h1 {
       font-size: clamp(1.65rem, 4vw, 2.55rem);
       font-weight: 900;
@@ -33,7 +37,11 @@
       letter-spacing: -0.6px;
       line-height: 1.28;
     }
-    .shop-page-hero h1 span { color: #ffc107; }
+
+    .shop-page-hero h1 span {
+      color: #ffc107;
+    }
+
     .shop-page-hero p {
       color: #cbd5e1;
       max-width: 680px;
@@ -41,6 +49,7 @@
       font-size: 0.98rem;
       line-height: 1.6;
     }
+
     .shop-wrap {
       max-width: 1120px;
       margin: 0 auto;
@@ -58,11 +67,13 @@
       padding-bottom: 16px;
       border-bottom: 1px solid #e2e8f0;
     }
+
     .cat-tabs {
       display: flex;
       gap: 8px;
       flex-wrap: wrap;
     }
+
     .cat-tab {
       background: #f1f5f9;
       color: #334155;
@@ -74,12 +85,17 @@
       cursor: pointer;
       transition: all 0.2s;
     }
-    .cat-tab:hover { background: #e2e8f0; }
+
+    .cat-tab:hover {
+      background: #e2e8f0;
+    }
+
     .cat-tab.active {
       background: #0f172a;
       color: #ffc107;
       border-color: #0f172a;
     }
+
     .cat-hint {
       font-size: 0.86rem;
       color: #64748b;
@@ -91,6 +107,7 @@
       grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
       gap: 26px;
     }
+
     .shop-card {
       background: #ffffff;
       border: 1px solid #e2e8f0;
@@ -102,22 +119,26 @@
       display: flex;
       flex-direction: column;
     }
+
     .shop-card:hover {
       transform: translateY(-5px);
       box-shadow: 0 18px 38px rgba(15, 23, 42, 0.12);
       border-color: #f59e0b;
     }
+
     .shop-card.upcoming {
       cursor: default;
       background: linear-gradient(145deg, #f8fafc, #eef2ff);
       border: 1.5px dashed #94a3b8;
       justify-content: center;
     }
+
     .shop-card.upcoming:hover {
       transform: none;
       box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
       border-color: #94a3b8;
     }
+
     .shop-card-upcoming-inner {
       padding: 32px 24px;
       display: flex;
@@ -125,6 +146,7 @@
       gap: 12px;
       align-items: flex-start;
     }
+
     .shop-card-yt-link {
       margin-top: 6px;
       font-size: 0.9rem;
@@ -132,7 +154,10 @@
       color: #dc2626;
       text-decoration: none;
     }
-    .shop-card-yt-link:hover { text-decoration: underline; }
+
+    .shop-card-yt-link:hover {
+      text-decoration: underline;
+    }
 
     .shop-card-thumb {
       position: relative;
@@ -140,6 +165,7 @@
       background: #0f172a;
       overflow: hidden;
     }
+
     .shop-card-thumb img {
       width: 100%;
       height: 100%;
@@ -147,7 +173,11 @@
       display: block;
       transition: transform 0.3s;
     }
-    .shop-card:hover .shop-card-thumb img { transform: scale(1.03); }
+
+    .shop-card:hover .shop-card-thumb img {
+      transform: scale(1.03);
+    }
+
     .shop-card-vol {
       position: absolute;
       top: 12px;
@@ -160,12 +190,14 @@
       font-weight: 800;
       border: 1px solid rgba(255, 193, 7, 0.45);
     }
+
     .shop-card-body {
       padding: 20px 22px 22px;
       display: flex;
       flex-direction: column;
       flex: 1;
     }
+
     .shop-card-meta-top {
       display: flex;
       justify-content: space-between;
@@ -173,10 +205,12 @@
       margin-bottom: 8px;
       font-size: 0.78rem;
     }
+
     .shop-card-cat {
       font-weight: 800;
       color: #1d4ed8;
     }
+
     .shop-card-sku {
       color: #64748b;
       font-weight: 700;
@@ -185,6 +219,7 @@
       padding: 2px 8px;
       border-radius: 6px;
     }
+
     .shop-card-title {
       font-size: 1.15rem;
       font-weight: 800;
@@ -192,12 +227,14 @@
       line-height: 1.35;
       margin-bottom: 6px;
     }
+
     .shop-card-sub {
       font-size: 0.88rem;
       color: #475569;
       line-height: 1.5;
       margin-bottom: 14px;
     }
+
     .shop-card-footer {
       margin-top: auto;
       padding-top: 14px;
@@ -207,25 +244,30 @@
       align-items: center;
       gap: 10px;
     }
+
     .shop-card-price-wrap {
       display: flex;
       align-items: baseline;
       gap: 6px;
     }
+
     .shop-card-price {
       font-size: 1.25rem;
       font-weight: 900;
       color: #dc2626;
     }
+
     .shop-card-price.consult {
       font-size: 1.05rem;
       color: #0f172a;
     }
+
     .shop-card-orig {
       font-size: 0.85rem;
       color: #94a3b8;
       text-decoration: line-through;
     }
+
     .shop-card-cta {
       font-size: 0.83rem;
       font-weight: 800;
@@ -242,17 +284,39 @@
       flex-wrap: wrap;
       margin-bottom: 12px;
     }
+
     .prod-badge {
       font-size: 0.76rem;
       font-weight: 700;
       padding: 4px 10px;
       border-radius: 6px;
     }
-    .prod-badge.gold { background: #fef3c7; color: #92400e; }
-    .prod-badge.navy { background: #e0e7ff; color: #1e3a8a; }
-    .prod-badge.green { background: #d1fae5; color: #065f46; }
-    .prod-badge.sku { background: #0f172a; color: #ffc107; font-family: ui-monospace, monospace; }
-    .prod-badge.release { background: #f1f5f9; color: #334155; }
+
+    .prod-badge.gold {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .prod-badge.navy {
+      background: #e0e7ff;
+      color: #1e3a8a;
+    }
+
+    .prod-badge.green {
+      background: #d1fae5;
+      color: #065f46;
+    }
+
+    .prod-badge.sku {
+      background: #0f172a;
+      color: #ffc107;
+      font-family: ui-monospace, monospace;
+    }
+
+    .prod-badge.release {
+      background: #f1f5f9;
+      color: #334155;
+    }
 
     /* 상품 상세 뷰 */
     .detail-topbar {
@@ -263,6 +327,7 @@
       gap: 12px;
       margin-bottom: 22px;
     }
+
     .detail-back-btn {
       background: #ffffff;
       border: 1px solid #cbd5e1;
@@ -273,7 +338,12 @@
       border-radius: 10px;
       cursor: pointer;
     }
-    .detail-back-btn:hover { background: #f8fafc; border-color: #0f172a; }
+
+    .detail-back-btn:hover {
+      background: #f8fafc;
+      border-color: #0f172a;
+    }
+
     .detail-sku-pill {
       font-size: 0.84rem;
       font-weight: 700;
@@ -295,12 +365,14 @@
       margin-bottom: 36px;
       align-items: start;
     }
+
     .detail-media-col img {
       width: 100%;
       border-radius: 18px;
       display: block;
       box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
     }
+
     .prod-title {
       font-size: 1.55rem;
       font-weight: 900;
@@ -308,12 +380,14 @@
       line-height: 1.3;
       margin-bottom: 8px;
     }
+
     .prod-subtitle {
       font-size: 0.95rem;
       color: #475569;
       margin-bottom: 14px;
       line-height: 1.5;
     }
+
     .prod-price-row {
       display: flex;
       align-items: baseline;
@@ -323,17 +397,41 @@
       padding-bottom: 14px;
       border-bottom: 1px solid #e2e8f0;
     }
-    .prod-sale { font-size: 1.9rem; font-weight: 900; color: #dc2626; }
-    .prod-sale.consult { font-size: 1.5rem; color: #0f172a; }
-    .prod-orig { font-size: 1rem; color: #94a3b8; text-decoration: line-through; }
-    .prod-ship { font-size: 0.86rem; font-weight: 700; color: #059669; }
+
+    .prod-sale {
+      font-size: 1.9rem;
+      font-weight: 900;
+      color: #dc2626;
+    }
+
+    .prod-sale.consult {
+      font-size: 1.5rem;
+      color: #0f172a;
+    }
+
+    .prod-orig {
+      font-size: 1rem;
+      color: #94a3b8;
+      text-decoration: line-through;
+    }
+
+    .prod-ship {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: #059669;
+    }
+
     .prod-bullets {
       list-style: none;
       margin-bottom: 18px;
       color: #334155;
       font-size: 0.92rem;
     }
-    .prod-bullets li { padding: 4px 0; line-height: 1.45; }
+
+    .prod-bullets li {
+      padding: 4px 0;
+      line-height: 1.45;
+    }
 
     .purchase-summary-box {
       background: #f8fafc;
@@ -342,6 +440,7 @@
       padding: 16px 18px;
       margin-bottom: 18px;
     }
+
     .qty-row {
       display: flex;
       justify-content: space-between;
@@ -351,7 +450,13 @@
       margin-bottom: 12px;
       border-bottom: 1px dashed #cbd5e1;
     }
-    .qty-label { font-size: 0.88rem; font-weight: 700; color: #334155; }
+
+    .qty-label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #334155;
+    }
+
     .qty-ctrl {
       display: inline-flex;
       align-items: center;
@@ -360,6 +465,7 @@
       background: #ffffff;
       overflow: hidden;
     }
+
     .qty-btn {
       width: 32px;
       height: 32px;
@@ -370,26 +476,42 @@
       font-weight: 800;
       cursor: pointer;
     }
-    .qty-btn:hover { background: #e2e8f0; }
+
+    .qty-btn:hover {
+      background: #e2e8f0;
+    }
+
     .qty-val {
       min-width: 36px;
       text-align: center;
       font-weight: 800;
       font-size: 0.95rem;
     }
+
     .total-row {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
     }
-    .total-label { font-size: 0.92rem; font-weight: 700; color: #475569; }
-    .total-price { font-size: 1.45rem; font-weight: 900; color: #dc2626; }
+
+    .total-label {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #475569;
+    }
+
+    .total-price {
+      font-size: 1.45rem;
+      font-weight: 900;
+      color: #dc2626;
+    }
 
     .prod-cta-stack {
       display: flex;
       flex-direction: column;
       gap: 10px;
     }
+
     .btn-shop-buy {
       display: block;
       width: 100%;
@@ -404,16 +526,19 @@
       cursor: pointer;
       transition: transform 0.2s, box-shadow 0.2s;
     }
+
     .btn-shop-buy:hover {
       transform: translateY(-2px);
       box-shadow: 0 10px 24px rgba(15, 23, 42, 0.25);
     }
+
     .btn-shop-buy.compact {
       width: auto;
       padding: 13px 28px;
       font-size: 1rem;
       white-space: nowrap;
     }
+
     .btn-shop-yt {
       display: block;
       text-align: center;
@@ -426,7 +551,10 @@
       border-radius: 12px;
       text-decoration: none;
     }
-    .btn-shop-yt:hover { background: #ffe4e6; }
+
+    .btn-shop-yt:hover {
+      background: #ffe4e6;
+    }
 
     /* 수록곡 미리듣기 */
     .preview-section {
@@ -437,10 +565,29 @@
       margin-bottom: 36px;
       border: 1px solid rgba(255, 193, 7, 0.35);
     }
-    .preview-header { margin-bottom: 18px; }
-    .preview-header h3 { font-size: 1.3rem; font-weight: 900; color: #ffc107; margin-bottom: 4px; }
-    .preview-header p { font-size: 0.9rem; color: #cbd5e1; }
-    .preview-list { display: flex; flex-direction: column; gap: 12px; }
+
+    .preview-header {
+      margin-bottom: 18px;
+    }
+
+    .preview-header h3 {
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: #ffc107;
+      margin-bottom: 4px;
+    }
+
+    .preview-header p {
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+
+    .preview-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
     .preview-item {
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid rgba(255, 255, 255, 0.12);
@@ -452,11 +599,13 @@
       gap: 16px;
       flex-wrap: wrap;
     }
+
     .preview-left {
       display: flex;
       align-items: center;
       gap: 14px;
     }
+
     .preview-num {
       width: 32px;
       height: 32px;
@@ -470,15 +619,30 @@
       justify-content: center;
       flex-shrink: 0;
     }
-    .preview-txt { display: flex; flex-direction: column; gap: 2px; }
-    .preview-title { font-size: 0.96rem; color: #ffffff; }
-    .preview-tag { font-size: 0.78rem; color: #94a3b8; }
+
+    .preview-txt {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .preview-title {
+      font-size: 0.96rem;
+      color: #ffffff;
+    }
+
+    .preview-tag {
+      font-size: 0.78rem;
+      color: #94a3b8;
+    }
+
     .preview-right {
       display: flex;
       align-items: center;
       gap: 12px;
       flex-wrap: wrap;
     }
+
     .preview-play-btn {
       background: #ffc107;
       color: #0f172a;
@@ -490,10 +654,12 @@
       cursor: pointer;
       min-width: 96px;
     }
+
     .preview-play-btn.playing {
       background: #ef4444;
       color: #ffffff;
     }
+
     .preview-audio-native {
       height: 34px;
       max-width: 240px;
@@ -506,12 +672,17 @@
       color: #0f172a;
       margin-bottom: 18px;
     }
-    .folder-section { margin-bottom: 42px; }
+
+    .folder-section {
+      margin-bottom: 42px;
+    }
+
     .folder-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 18px;
     }
+
     .folder-card {
       background: #ffffff;
       border: 1px solid #e2e8f0;
@@ -519,6 +690,7 @@
       padding: 20px 22px;
       box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
     }
+
     .folder-card-top {
       display: flex;
       justify-content: space-between;
@@ -526,13 +698,19 @@
       gap: 10px;
       margin-bottom: 8px;
     }
-    .folder-card p { font-size: 0.9rem; color: #475569; line-height: 1.5; }
+
+    .folder-card p {
+      font-size: 0.9rem;
+      color: #475569;
+      line-height: 1.5;
+    }
 
     .detail-gallery {
       max-width: 860px;
       margin: 0 auto 44px;
       text-align: center;
     }
+
     .detail-gallery img {
       width: 100%;
       max-width: 860px;
@@ -553,6 +731,7 @@
       gap: 16px;
       flex-wrap: wrap;
     }
+
     .detail-bottom-sub {
       display: block;
       font-size: 0.85rem;
@@ -572,7 +751,11 @@
       justify-content: center;
       padding: 20px;
     }
-    .modal-overlay[hidden] { display: none; }
+
+    .modal-overlay[hidden] {
+      display: none;
+    }
+
     .checkout-modal {
       background: #ffffff;
       width: 100%;
@@ -583,6 +766,7 @@
       box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
       border: 1px solid #e2e8f0;
     }
+
     .modal-header {
       background: #0f172a;
       color: #ffffff;
@@ -594,7 +778,14 @@
       top: 0;
       z-index: 2;
     }
-    .modal-header h2 { font-size: 1.2rem; font-weight: 900; color: #ffc107; margin: 0; }
+
+    .modal-header h2 {
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: #ffc107;
+      margin: 0;
+    }
+
     .modal-close-btn {
       background: rgba(255, 255, 255, 0.14);
       border: none;
@@ -606,7 +797,11 @@
       cursor: pointer;
       line-height: 1;
     }
-    .modal-body { padding: 26px; }
+
+    .modal-body {
+      padding: 26px;
+    }
+
     .modal-prod-summary {
       display: flex;
       align-items: center;
@@ -617,6 +812,7 @@
       padding: 14px 16px;
       margin-bottom: 22px;
     }
+
     .modal-prod-summary img {
       width: 72px;
       height: 72px;
@@ -624,10 +820,29 @@
       border-radius: 10px;
       flex-shrink: 0;
     }
-    .modal-prod-info { flex: 1; }
-    .modal-prod-title { font-weight: 800; font-size: 1rem; color: #0f172a; margin-bottom: 3px; }
-    .modal-prod-meta { font-size: 0.83rem; color: #64748b; }
-    .modal-prod-total { font-size: 1.25rem; font-weight: 900; color: #dc2626; white-space: nowrap; }
+
+    .modal-prod-info {
+      flex: 1;
+    }
+
+    .modal-prod-title {
+      font-weight: 800;
+      font-size: 1rem;
+      color: #0f172a;
+      margin-bottom: 3px;
+    }
+
+    .modal-prod-meta {
+      font-size: 0.83rem;
+      color: #64748b;
+    }
+
+    .modal-prod-total {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: #dc2626;
+      white-space: nowrap;
+    }
 
     .pay-section-title {
       font-size: 0.96rem;
@@ -635,12 +850,14 @@
       color: #0f172a;
       margin-bottom: 12px;
     }
+
     .pay-method-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
       margin-bottom: 20px;
     }
+
     .pay-method-card {
       text-align: left;
       background: #ffffff;
@@ -650,8 +867,21 @@
       cursor: pointer;
       transition: all 0.2s;
     }
-    .pay-method-card strong { display: block; font-size: 0.98rem; color: #0f172a; margin-bottom: 4px; }
-    .pay-method-card span { display: block; font-size: 0.8rem; color: #64748b; line-height: 1.4; }
+
+    .pay-method-card strong {
+      display: block;
+      font-size: 0.98rem;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+
+    .pay-method-card span {
+      display: block;
+      font-size: 0.8rem;
+      color: #64748b;
+      line-height: 1.4;
+    }
+
     .pay-method-card.active {
       border-color: #0f172a;
       background: #fffbeb;
@@ -664,7 +894,14 @@
       border-radius: 16px;
       padding: 20px;
     }
-    .pay-panel p { font-size: 0.9rem; color: #334155; line-height: 1.55; margin-bottom: 14px; }
+
+    .pay-panel p {
+      font-size: 0.9rem;
+      color: #334155;
+      line-height: 1.55;
+      margin-bottom: 14px;
+    }
+
     .btn-naver-pay {
       display: block;
       width: 100%;
@@ -677,7 +914,10 @@
       border-radius: 12px;
       text-decoration: none;
     }
-    .btn-naver-pay:hover { background: #02b350; }
+
+    .btn-naver-pay:hover {
+      background: #02b350;
+    }
 
     .bank-info-box {
       background: #ffffff;
@@ -688,16 +928,34 @@
       font-size: 0.88rem;
       color: #1e293b;
     }
-    .bank-info-box div { padding: 3px 0; }
+
+    .bank-info-box div {
+      padding: 3px 0;
+    }
+
     .bank-form-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
       margin-bottom: 14px;
     }
-    .bank-field { display: flex; flex-direction: column; gap: 5px; }
-    .bank-field.full { grid-column: 1 / -1; }
-    .bank-field label { font-size: 0.82rem; font-weight: 700; color: #334155; }
+
+    .bank-field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .bank-field.full {
+      grid-column: 1 / -1;
+    }
+
+    .bank-field label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #334155;
+    }
+
     .bank-field input {
       padding: 10px 12px;
       border: 1px solid #cbd5e1;
@@ -705,6 +963,7 @@
       font-size: 0.92rem;
       background: #ffffff;
     }
+
     .bank-err {
       color: #dc2626;
       font-size: 0.85rem;
@@ -712,13 +971,20 @@
       min-height: 20px;
       margin-bottom: 8px;
     }
+
     .bank-result-box {
       background: #ecfdf5;
       border: 1px solid #10b981;
       border-radius: 14px;
       padding: 18px;
     }
-    .bank-result-box h4 { color: #065f46; font-size: 1.05rem; margin-bottom: 8px; }
+
+    .bank-result-box h4 {
+      color: #065f46;
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+
     .bank-order-pre {
       background: #ffffff;
       border: 1px solid #a7f3d0;
@@ -730,11 +996,13 @@
       margin: 10px 0 14px;
       font-family: inherit;
     }
+
     .bank-result-actions {
       display: flex;
       gap: 10px;
       flex-wrap: wrap;
     }
+
     .btn-secondary-sm {
       flex: 1;
       min-width: 150px;
@@ -749,6 +1017,7 @@
       color: #0f172a;
       text-decoration: none;
     }
+
     .btn-primary-sm {
       flex: 1;
       min-width: 150px;
@@ -765,13 +1034,28 @@
     }
 
     @media (max-width: 820px) {
-      .product-showcase { grid-template-columns: 1fr; padding: 20px; }
-      .pay-method-grid, .bank-form-grid { grid-template-columns: 1fr; }
-      .modal-prod-summary { flex-wrap: wrap; }
-      .preview-audio-native { max-width: 100%; width: 100%; }
+      .product-showcase {
+        grid-template-columns: 1fr;
+        padding: 20px;
+      }
+
+      .pay-method-grid,
+      .bank-form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .modal-prod-summary {
+        flex-wrap: wrap;
+      }
+
+      .preview-audio-native {
+        max-width: 100%;
+        width: 100%;
+      }
     }
   </style>
 </head>
+
 <body>
   <header>
     <div class="logo">
@@ -790,7 +1074,7 @@
 
   <section class="shop-page-hero">
     <span class="shop-pill">유튜브 [알고리듬] 공식 음악 USB 스토어</span>
-    <h1>유튜브 알고리듬의 그 음악,<br /><span>이제 운전할 때 USB로 들으세요</span></h1>
+    <h1>요즘 가장 핫한 AI 음악!<br /><span>이제 차에 USB 꽂고 운전하면서 들으세요!</span></h1>
     <p>차에 꽂기만 하면 데이터 걱정 없이 자동 재생 · 발매 시기별 품번(Vol. 시리즈)으로 원하는 음악 USB를 골라 미리듣기 후 간편하게 결제하세요.</p>
   </section>
 
@@ -813,7 +1097,8 @@
   </main>
 
   <!-- 3. 일반 쇼핑몰형 큰 결제 모달 -->
-  <div id="checkoutModal" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle">
+  <div id="checkoutModal" class="modal-overlay" hidden role="dialog" aria-modal="true"
+    aria-labelledby="checkoutModalTitle">
     <div class="checkout-modal">
       <div class="modal-header">
         <h2 id="checkoutModalTitle">💳 주문 / 결제 방법 선택</h2>
@@ -846,7 +1131,8 @@
           <p>
             <strong>네이버 스마트스토어(하이래빗마켓)</strong> 안전결제 창에서 신용·체크카드, 네이버페이, 카카오/간편결제 및 배송 조회까지 한 번에 편리하게 결제하실 수 있습니다.
           </p>
-          <a id="naverPayLink" class="btn-naver-pay" href="https://smartstore.naver.com/" target="_blank" rel="noopener noreferrer">
+          <a id="naverPayLink" class="btn-naver-pay" href="https://smartstore.naver.com/" target="_blank"
+            rel="noopener noreferrer">
             N 네이버 스마트스토어에서 안전결제하기 →
           </a>
         </div>
@@ -897,8 +1183,10 @@
   <footer id="contact">
     <div class="footer-info">
       <p style="font-size: 14px;"><strong>유한회사 하이래빗</strong> | 대표: 김효이 | 사업자등록번호: 170-81-04056</p>
-      <p style="font-size: 14px;">주문·제휴 문의: <a href="mailto:ceokim@high-rabbitltd.com" style="color: #94a3b8; text-decoration: none;">ceokim@high-rabbitltd.com</a></p>
-      <p style="font-size: 12px; color: #64748b; margin-top: 8px;">안정적인 차량 재생을 위해 전용 사용을 권장하며, 고객 임의 포맷·파일 삭제·변조 시 A/S 제외 / 봉인 씰 훼손 시 단순 변심 반품 불가</p>
+      <p style="font-size: 14px;">주문·제휴 문의: <a href="mailto:ceokim@high-rabbitltd.com"
+          style="color: #94a3b8; text-decoration: none;">ceokim@high-rabbitltd.com</a></p>
+      <p style="font-size: 12px; color: #64748b; margin-top: 8px;">안정적인 차량 재생을 위해 전용 사용을 권장하며, 고객 임의 포맷·파일 삭제·변조 시 A/S
+        제외 / 봉인 씰 훼손 시 단순 변심 반품 불가</p>
     </div>
     <div class="copyright">© 2026 High Rabbit Ltd. All rights reserved.</div>
   </footer>
@@ -906,4 +1194,5 @@
   <script src="shop-data.js?v=2"></script>
   <script src="shop.js"></script>
 </body>
+
 </html>
