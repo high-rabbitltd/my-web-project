@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>하이래빗 공식 USB 쇼핑몰 | 하이래빗마켓 (HiRabbit Market)</title>
+  <meta name="description" content="유한회사 하이래빗 공식 음악 USB 쇼핑몰. 전곡 자체 제작 창작 트로트·발라드 50곡 차량용 드라이브 USB, 카페·매장 237곡 USB. 무료배송 및 USB-C 젠더 증정." />
+  <link rel="canonical" href="https://high-rabbitltd.com/shop.html" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .shop-page-hero {
+      background: linear-gradient(135deg, #0d1321 0%, #1a233a 60%, #111827 100%);
+      color: #f8fafc;
+      padding: 64px 6% 52px;
+      text-align: center;
+      border-bottom: 2px solid rgba(255, 193, 7, 0.35);
+    }
+    .shop-pill {
+      display: inline-block;
+      background: rgba(255, 193, 7, 0.16);
+      border: 1px solid #ffc107;
+      color: #ffd54f;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .shop-page-hero h1 {
+      font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+      font-weight: 900;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+    .shop-page-hero p {
+      color: #cbd5e1;
+      max-width: 680px;
+      margin: 0 auto;
+      font-size: 1rem;
+    }
+    .shop-wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+    .product-showcase {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 36px;
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+      border: 1px solid #e2e8f0;
+      margin-bottom: 42px;
+      align-items: center;
+    }
+    .product-showcase img {
+      width: 100%;
+      border-radius: 18px;
+      display: block;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    }
+    .prod-badge-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .prod-badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .prod-badge.gold { background: #fef3c7; color: #92400e; }
+    .prod-badge.navy { background: #e0e7ff; color: #1e3a8a; }
+    .prod-badge.green { background: #d1fae5; color: #065f46; }
+    .prod-title {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.3;
+      margin-bottom: 10px;
+    }
+    .prod-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin: 16px 0;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .prod-sale { font-size: 1.9rem; font-weight: 900; color: #dc2626; }
+    .prod-orig { font-size: 1rem; color: #94a3b8; text-decoration: line-through; }
+    .prod-ship { font-size: 0.88rem; font-weight: 700; color: #059669; }
+    .prod-bullets {
+      list-style: none;
+      margin-bottom: 22px;
+      color: #334155;
+      font-size: 0.94rem;
+    }
+    .prod-bullets li {
+      padding: 5px 0;
+    }
+    .prod-cta-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .btn-shop-primary {
+      display: block;
+      text-align: center;
+      background: linear-gradient(135deg, #111827, #1e293b);
+      color: #ffc107;
+      font-weight: 800;
+      font-size: 1.02rem;
+      padding: 15px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      border: 2px solid #ffc107;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn-shop-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(17, 24, 39, 0.25);
+    }
+    .btn-shop-naver {
+      display: block;
+      text-align: center;
+      background: #03c75a;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.98rem;
+      padding: 13px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: transform 0.2s;
+    }
+    .btn-shop-naver:hover { transform: translateY(-2px); }
+    .cafe-card {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      color: #f8fafc;
+      border-radius: 20px;
+      padding: 28px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+      border: 1px solid rgba(255, 193, 7, 0.3);
+    }
+    .detail-gallery {
+      max-width: 860px;
+      margin: 0 auto 56px;
+      text-align: center;
+    }
+    .detail-gallery h2 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      color: #0f172a;
+    }
+    .detail-gallery img {
+      width: 100%;
+      max-width: 860px;
+      display: block;
+      margin: 0 auto 16px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    .order-box {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #f8fafc;
+      border: 2px solid #1e293b;
+      border-radius: 20px;
+      padding: 32px;
+    }
+    .order-box h2 {
+      font-size: 1.45rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: #0f172a;
+    }
+    .order-sub {
+      font-size: 0.92rem;
+      color: #475569;
+      margin-bottom: 22px;
+    }
+    .order-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .order-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+    .order-field.full { grid-column: 1 / -1; }
+    .order-field label { font-size: 0.85rem; font-weight: 700; color: #334155; }
+    .order-field input, .order-field select {
+      padding: 11px 13px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      background: #ffffff;
+    }
+    .order-status {
+      margin-top: 14px;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: none;
+    }
+    .order-status.ok { display: block; background: #d1fae5; color: #065f46; }
+    .order-status.err { display: block; background: #fee2e2; color: #991b1b; }
+    @media (max-width: 820px) {
+      .product-showcase { grid-template-columns: 1fr; padding: 20px; }
+      .order-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <a href="index.html"><img src="assets/logo.png" alt="High Rabbit Logo" /></a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html#home">홈</a></li>
+        <li><a href="shop.html" style="color: #d97706; font-weight: 800;">🛒 USB 쇼핑몰</a></li>
+        <li><a href="index.html#playground">24시 AI 놀이터</a></li>
+        <li><a href="index.html#services">주요 사업</a></li>
+        <li><a href="index.html#contact">문의</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="shop-page-hero">
+    <span class="shop-pill">하이래빗 공식 직거래 스토어 · 수수료 ZERO 혜택</span>
+    <h1>하이래빗 뮤직 USB 공식 쇼핑몰</h1>
+    <p>전곡 유한회사 하이래빗 자체 제작 창작 음원 · -14 LUFS 마스터링 · FAT32 전 차량 100% 호환</p>
+  </section>
+
+  <main class="shop-wrap">
+    <!-- 상품 A: 드라이브 USB 50곡 -->
+    <section class="product-showcase">
+      <div>
+        <img src="assets/usb_drive_thumb.jpg" alt="알고리듬 드라이브 뮤직 USB 50곡" />
+      </div>
+      <div>
+        <div class="prod-badge-row">
+          <span class="prod-badge gold">BEST · 신곡 50곡</span>
+          <span class="prod-badge green">무료배송</span>
+          <span class="prod-badge navy">USB-C 젠더 무료 증정</span>
+        </div>
+        <h2 class="prod-title">알고리듬 차량용 드라이브 뮤직 USB 50곡</h2>
+        <div class="prod-price-row">
+          <span class="prod-sale">28,900원</span>
+          <span class="prod-orig">39,000원</span>
+          <span class="prod-ship">전 상품 무료배송</span>
+        </div>
+        <ul class="prod-bullets">
+          <li>✔ <strong>1단계 간편 폴더</strong>: 신나는 드라이브 트로트 31곡 + 감성 발라드 19곡</li>
+          <li>✔ <strong>방송급 마스터링</strong>: 전곡 -14 LUFS 볼륨 평준화 · MP3 320kbps</li>
+          <li>✔ <strong>차량 화면 표시</strong>: ID3 곡 제목 · 하이래빗 정식 앨범 커버 내장</li>
+          <li>✔ <strong>전 차종 호환</strong>: KC인증 정품 16GB USB + 최신 차량용 USB-C 젠더 증정</li>
+          <li>✔ <strong>안심 A/S</strong>: 차량 인식 오류 시 1:1 점검 후 새 제품 무료 교환</li>
+        </ul>
+        <div class="prod-cta-stack">
+          <a href="#direct-order" class="btn-shop-primary">🛒 홈페이지 직접 주문하기 (수수료 없는 공식 직거래)</a>
+          <a href="https://smartstore.naver.com/" target="_blank" rel="noopener noreferrer" class="btn-shop-naver">N 네이버 스마트스토어 (하이래빗마켓) 바로가기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 상품 B: 카페·매장 USB 237곡 -->
+    <section class="cafe-card">
+      <div>
+        <span class="prod-badge gold" style="display: inline-block; margin-bottom: 8px;">매장 · 카페 · 드라이브 대용량</span>
+        <h3 style="font-size: 1.35rem; margin-bottom: 6px;">☕ 알고리듬 카페 · 매장 BGM USB (총 237곡)</h3>
+        <p style="color: #cbd5e1; font-size: 0.92rem;">01_경쾌한 모닝·라운지(77곡) + 02_잔잔한 힐링·카페(160곡) · 저작권 걱정 없는 매장 음악 (-14 LUFS 마스터링 완료)</p>
+      </div>
+      <a href="#direct-order" class="btn-shop-primary" style="padding: 12px 22px; font-size: 0.92rem; white-space: nowrap;">카페 USB 주문·문의</a>
+    </section>
+
+    <!-- 상세페이지 이미지 2장 -->
+    <section class="detail-gallery">
+      <h2>상품 상세 정보 및 50곡 전체 트랙리스트</h2>
+      <img src="assets/usb_drive_detail1.jpg" alt="알고리듬 드라이브 뮤직 USB 핵심 혜택" />
+      <img src="assets/usb_drive_detail2.jpg" alt="50곡 전체 트랙리스트 및 필독 안내" />
+    </section>
+
+    <!-- 수수료 0원 공식 직거래 주문서 -->
+    <section class="order-box" id="direct-order">
+      <h2>📦 홈페이지 공식 직거래 주문서 (수수료 0원)</h2>
+      <p class="order-sub">아래 정보를 입력하고 주문 접수 버튼을 누르시면 하이래빗 공식 이메일(<strong>ceokim@high-rabbitltd.com</strong>)로 바로 주문서가 작성됩니다. 확인 후 입금 계좌 및 당일 출고 안내를 드립니다.</p>
+      <form id="directOrderForm" novalidate>
+        <div class="order-grid">
+          <div class="order-field">
+            <label for="orderProduct">상품 선택</label>
+            <select id="orderProduct" required>
+              <option value="드라이브 뮤직 USB 50곡 (28,900원 · 무료배송)">드라이브 뮤직 USB 50곡 (28,900원 · 무료배송)</option>
+              <option value="카페·매장 BGM USB 237곡 (별도 상담/예약)">카페·매장 BGM USB 237곡 (별도 상담/예약)</option>
+              <option value="드라이브 USB + 카페 USB 세트 구매 문의">드라이브 USB + 카페 USB 세트 구매 문의</option>
+            </select>
+          </div>
+          <div class="order-field">
+            <label for="orderQty">수량</label>
+            <input id="orderQty" type="number" min="1" max="50" value="1" required />
+          </div>
+          <div class="order-field">
+            <label for="orderName">수령인 성함</label>
+            <input id="orderName" type="text" maxlength="40" placeholder="홍길동" required />
+          </div>
+          <div class="order-field">
+            <label for="orderPhone">연락처</label>
+            <input id="orderPhone" type="tel" maxlength="20" placeholder="010-0000-0000" required />
+          </div>
+          <div class="order-field full">
+            <label for="orderAddr">배송 받으실 주소</label>
+            <input id="orderAddr" type="text" maxlength="200" placeholder="도로명 주소 및 상세 주소" required />
+          </div>
+        </div>
+        <button type="submit" class="btn-shop-primary" style="width: 100%; margin-top: 8px;">공식 직거래 주문서 접수하기 (이메일 발송 / 내용 복사)</button>
+        <div id="orderStatus" class="order-status" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-info">
+      <p style="font-size: 14px;"><strong>유한회사 하이래빗</strong> | 대표: 김효이 | 사업자등록번호: 170-81-04056</p>
+      <p style="font-size: 14px;">주문·제휴 문의: <a href="mailto:ceokim@high-rabbitltd.com" style="color: #94a3b8; text-decoration: none;">ceokim@high-rabbitltd.com</a></p>
+      <p style="font-size: 12px; color: #64748b; margin-top: 8px;">안정적인 차량 재생을 위해 전용 사용을 권장하며, 고객 임의 포맷·파일 삭제·변조 시 A/S 제외 / 봉인 씰 훼손 시 단순 변심 반품 불가</p>
+    </div>
+    <div class="copyright">© 2026 High Rabbit Ltd. All rights reserved.</div>
+  </footer>
+
+  <script>
+    (function () {
+      const form = document.getElementById('directOrderForm');
+      const statusEl = document.getElementById('orderStatus');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const product = document.getElementById('orderProduct').value.trim();
+        const qty = parseInt(document.getElementById('orderQty').value, 10);
+        const name = document.getElementById('orderName').value.trim();
+        const phone = document.getElementById('orderPhone').value.trim();
+        const addr = document.getElementById('orderAddr').value.trim();
+
+        if (!name || !phone || !addr || isNaN(qty) || qty < 1 || qty > 50) {
+          statusEl.className = 'order-status err';
+          statusEl.textContent = '성함, 연락처, 배송 주소, 수량(1~50)을 정확히 입력해 주세요.';
+          return;
+        }
+
+        const summary = [
+          '[하이래빗 공식 직거래 USB 주문서]',
+          '상품: ' + product,
+          '수량: ' + qty + '개',
+          '수령인: ' + name,
+          '연락처: ' + phone,
+          '배송지: ' + addr
+        ].join('\n');
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(summary).catch(function () {});
+        }
+        statusEl.className = 'order-status ok';
+        statusEl.textContent = '주문 내용이 복사되었으며 이메일 작성 창이 열립니다. (이메일 앱이 안 열리면 ceokim@high-rabbitltd.com 으로 복사된 내용을 붙여넣어 보내주세요!)';
+
+        const subject = encodeURIComponent('[하이래빗 USB 주문] ' + name + '님 (' + qty + '개)');
+        const body = encodeURIComponent(summary);
+        window.location.href = 'mailto:ceokim@high-rabbitltd.com?subject=' + subject + '&body=' + body;
+      });
+    })();
+  </script>
+</body>
+</html>
