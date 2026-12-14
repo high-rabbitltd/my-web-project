@@ -62,24 +62,29 @@ window.HIRABBIT_PRODUCTS = [
     ],
     previews: [
       {
-        title: '알고리듬 드라이브 하이라이트 #1',
-        tag: '드라이브 트로트',
-        src: 'assets/previews/drive_preview_01.mp3'
+        title: '013. 고민은 휴게소에 두고 가세요',
+        tag: '01_신나는 드라이브 트로트 · 수록곡',
+        src: 'assets/previews/drive_preview_01.mp3?v=2'
       },
       {
-        title: '서울 바이브 (Seoul Vibe)',
-        tag: '시티 드라이브',
-        src: 'assets/previews/drive_preview_02.mp3'
+        title: '008. 낭만가득 여수',
+        tag: '01_신나는 드라이브 트로트 · 수록곡',
+        src: 'assets/previews/drive_preview_02.mp3?v=2'
       },
       {
-        title: '여수 밤바다 감성 드라이브',
-        tag: '감성 발라드',
-        src: 'assets/previews/drive_preview_03.mp3'
+        title: '022. 가을 타지 말고 썸 타',
+        tag: '01_신나는 드라이브 트로트 · 수록곡',
+        src: 'assets/previews/drive_preview_03.mp3?v=2'
       },
       {
-        title: '가을 썸 (Autumn Some)',
-        tag: '감성 드라이브',
-        src: 'assets/previews/drive_preview_04.mp3'
+        title: '001. 차마 하지 못한 말, 사랑했다',
+        tag: '02_감성 발라드 · 수록곡',
+        src: 'assets/previews/drive_preview_04.mp3?v=2'
+      },
+      {
+        title: '017. 겨울밤의 막차',
+        tag: '02_감성 발라드 · 수록곡',
+        src: 'assets/previews/drive_preview_05.mp3?v=2'
       }
     ]
   },
@@ -120,9 +125,14 @@ window.HIRABBIT_PRODUCTS = [
     ],
     previews: [
       {
-        title: '알고리듬 카페 BGM 하이라이트',
-        tag: '카페 · 라운지',
-        src: 'assets/previews/cafe_preview_01.mp3'
+        title: '003. Refreshing Afternoon Full of Mango Scent',
+        tag: '01_경쾌한 모닝·라운지 · 수록곡',
+        src: 'assets/previews/cafe_preview_01.mp3?v=2'
+      },
+      {
+        title: '001. Focus in the Quiet Rain',
+        tag: '02_잔잔한 힐링·카페 · 수록곡',
+        src: 'assets/previews/cafe_preview_02.mp3?v=2'
       }
     ]
   }
