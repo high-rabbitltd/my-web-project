@@ -30,7 +30,7 @@ window.HIRABBIT_PRODUCTS = [
     ],
     title: '알고리듬 드라이빙 음악 USB Vol.01 (50곡)',
     shortTitle: '드라이빙 음악 USB Vol.01 (50곡)',
-    subtitle: '유튜브 [알고리듬]의 그 음악, 이제 운전할 때 차에 꽂고 바로 들으세요!',
+    subtitle: '50곡 3시간 동안 끊김 없이 연속 재생 · 반복 재생 가능! 광고·인터넷·요금 없이 차에 꽂고 바로 들으세요.',
     trackCount: 50,
     price: 28900,
     origPrice: 39000,
@@ -50,6 +50,7 @@ window.HIRABBIT_PRODUCTS = [
     youtubeChannelUrl: 'https://www.youtube.com/@Algorhythm_Music3',
     youtubeChannelLabel: '유튜브 [알고리듬] 채널에서 전체 감상',
     bullets: [
+      { strong: '3시간 논스톱 재생', text: '50곡 3시간 동안 끊김 없이 연속 재생 · 무한 반복 재생 가능 (광고·인터넷·요금 X)' },
       { strong: '1단계 간편 폴더', text: '신나는 드라이브 트로트 31곡 + 감성 발라드 19곡 (총 50곡)' },
       { strong: '방송급 마스터링', text: '전곡 -14 LUFS 볼륨 평준화 · MP3 320kbps 고음질' },
       { strong: '차량 화면 표시', text: 'ID3 곡 제목 · 하이래빗 정식 앨범 커버 내장' },
