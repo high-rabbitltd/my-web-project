@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>하이래빗 공식 USB 쇼핑몰 | 하이래빗마켓 (HiRabbit Market)</title>
-  <meta name="description" content="유한회사 하이래빗 공식 음악 USB 쇼핑몰. 전곡 자체 제작 창작 트로트·발라드 50곡 차량용 드라이브 USB, 카페·매장 237곡 USB. 무료배송 및 USB-C 젠더 증정." />
+  <title>하이래빗 공식 음악 USB 스토어 | 드라이빙 음악 USB · 카페 BGM USB</title>
+  <meta name="description" content="유튜브 알고리듬의 그 음악, 이제 운전할 때 USB로 들으세요! 발매 호수·품번별 드라이빙 음악 USB, 카페·매장 BGM USB 공식 스토어. 수록곡 미리듣기 지원." />
   <link rel="canonical" href="https://high-rabbitltd.com/shop.html" />
   <link rel="stylesheet" href="style.css" />
   <style>
     .shop-page-hero {
-      background: linear-gradient(135deg, #0d1321 0%, #1a233a 60%, #111827 100%);
+      background: linear-gradient(135deg, #0b1120 0%, #172554 55%, #0f172a 100%);
       color: #f8fafc;
-      padding: 64px 6% 52px;
+      padding: 56px 6% 48px;
       text-align: center;
       border-bottom: 2px solid rgba(255, 193, 7, 0.35);
     }
@@ -19,56 +19,231 @@
       display: inline-block;
       background: rgba(255, 193, 7, 0.16);
       border: 1px solid #ffc107;
-      color: #ffd54f;
+      color: #fde68a;
       padding: 6px 16px;
       border-radius: 999px;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 700;
       margin-bottom: 14px;
     }
     .shop-page-hero h1 {
-      font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+      font-size: clamp(1.65rem, 4vw, 2.55rem);
       font-weight: 900;
       margin-bottom: 12px;
-      letter-spacing: -0.5px;
+      letter-spacing: -0.6px;
+      line-height: 1.28;
     }
+    .shop-page-hero h1 span { color: #ffc107; }
     .shop-page-hero p {
       color: #cbd5e1;
       max-width: 680px;
       margin: 0 auto;
-      font-size: 1rem;
+      font-size: 0.98rem;
+      line-height: 1.6;
     }
     .shop-wrap {
-      max-width: 1100px;
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 48px 20px 80px;
+      padding: 40px 20px 84px;
     }
-    .product-showcase {
-      display: grid;
-      grid-template-columns: 1fr 1.05fr;
-      gap: 36px;
-      background: #ffffff;
-      border-radius: 24px;
-      padding: 32px;
-      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
-      border: 1px solid #e2e8f0;
-      margin-bottom: 42px;
+
+    /* 카테고리 탭 */
+    .cat-bar {
+      display: flex;
+      justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #e2e8f0;
     }
-    .product-showcase img {
-      width: 100%;
-      border-radius: 18px;
-      display: block;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
-    }
-    .prod-badge-row {
+    .cat-tabs {
       display: flex;
       gap: 8px;
+      flex-wrap: wrap;
+    }
+    .cat-tab {
+      background: #f1f5f9;
+      color: #334155;
+      border: 1px solid #cbd5e1;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .cat-tab:hover { background: #e2e8f0; }
+    .cat-tab.active {
+      background: #0f172a;
+      color: #ffc107;
+      border-color: #0f172a;
+    }
+    .cat-hint {
+      font-size: 0.86rem;
+      color: #64748b;
+    }
+
+    /* 상품 목록 그리드 */
+    .shop-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 26px;
+    }
+    .shop-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+      transition: transform 0.22s, box-shadow 0.22s, border-color 0.22s;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+    }
+    .shop-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 38px rgba(15, 23, 42, 0.12);
+      border-color: #f59e0b;
+    }
+    .shop-card.upcoming {
+      cursor: default;
+      background: linear-gradient(145deg, #f8fafc, #eef2ff);
+      border: 1.5px dashed #94a3b8;
+      justify-content: center;
+    }
+    .shop-card.upcoming:hover {
+      transform: none;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+      border-color: #94a3b8;
+    }
+    .shop-card-upcoming-inner {
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: flex-start;
+    }
+    .shop-card-yt-link {
+      margin-top: 6px;
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: #dc2626;
+      text-decoration: none;
+    }
+    .shop-card-yt-link:hover { text-decoration: underline; }
+
+    .shop-card-thumb {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      background: #0f172a;
+      overflow: hidden;
+    }
+    .shop-card-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s;
+    }
+    .shop-card:hover .shop-card-thumb img { transform: scale(1.03); }
+    .shop-card-vol {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(15, 23, 42, 0.88);
+      color: #ffc107;
+      padding: 5px 11px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      border: 1px solid rgba(255, 193, 7, 0.45);
+    }
+    .shop-card-body {
+      padding: 20px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .shop-card-meta-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 0.78rem;
+    }
+    .shop-card-cat {
+      font-weight: 800;
+      color: #1d4ed8;
+    }
+    .shop-card-sku {
+      color: #64748b;
+      font-weight: 700;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      background: #f1f5f9;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .shop-card-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.35;
+      margin-bottom: 6px;
+    }
+    .shop-card-sub {
+      font-size: 0.88rem;
+      color: #475569;
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+    .shop-card-footer {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid #f1f5f9;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .shop-card-price-wrap {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+    .shop-card-price {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: #dc2626;
+    }
+    .shop-card-price.consult {
+      font-size: 1.05rem;
+      color: #0f172a;
+    }
+    .shop-card-orig {
+      font-size: 0.85rem;
+      color: #94a3b8;
+      text-decoration: line-through;
+    }
+    .shop-card-cta {
+      font-size: 0.83rem;
+      font-weight: 800;
+      color: #0f172a;
+      background: #fef3c7;
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+
+    /* 공통 배지 */
+    .prod-badge-row {
+      display: flex;
+      gap: 6px;
       flex-wrap: wrap;
       margin-bottom: 12px;
     }
     .prod-badge {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       padding: 4px 10px;
       border-radius: 6px;
@@ -76,92 +251,287 @@
     .prod-badge.gold { background: #fef3c7; color: #92400e; }
     .prod-badge.navy { background: #e0e7ff; color: #1e3a8a; }
     .prod-badge.green { background: #d1fae5; color: #065f46; }
-    .prod-title {
-      font-size: 1.65rem;
+    .prod-badge.sku { background: #0f172a; color: #ffc107; font-family: ui-monospace, monospace; }
+    .prod-badge.release { background: #f1f5f9; color: #334155; }
+
+    /* 상품 상세 뷰 */
+    .detail-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .detail-back-btn {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      color: #0f172a;
       font-weight: 800;
+      font-size: 0.9rem;
+      padding: 9px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .detail-back-btn:hover { background: #f8fafc; border-color: #0f172a; }
+    .detail-sku-pill {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+
+    .product-showcase {
+      display: grid;
+      grid-template-columns: 1fr 1.08fr;
+      gap: 36px;
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+      border: 1px solid #e2e8f0;
+      margin-bottom: 36px;
+      align-items: start;
+    }
+    .detail-media-col img {
+      width: 100%;
+      border-radius: 18px;
+      display: block;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    }
+    .prod-title {
+      font-size: 1.55rem;
+      font-weight: 900;
       color: #0f172a;
       line-height: 1.3;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
+    }
+    .prod-subtitle {
+      font-size: 0.95rem;
+      color: #475569;
+      margin-bottom: 14px;
+      line-height: 1.5;
     }
     .prod-price-row {
       display: flex;
       align-items: baseline;
       gap: 10px;
-      margin: 16px 0;
-      padding-bottom: 16px;
+      flex-wrap: wrap;
+      margin: 14px 0;
+      padding-bottom: 14px;
       border-bottom: 1px solid #e2e8f0;
     }
     .prod-sale { font-size: 1.9rem; font-weight: 900; color: #dc2626; }
+    .prod-sale.consult { font-size: 1.5rem; color: #0f172a; }
     .prod-orig { font-size: 1rem; color: #94a3b8; text-decoration: line-through; }
-    .prod-ship { font-size: 0.88rem; font-weight: 700; color: #059669; }
+    .prod-ship { font-size: 0.86rem; font-weight: 700; color: #059669; }
     .prod-bullets {
       list-style: none;
-      margin-bottom: 22px;
+      margin-bottom: 18px;
       color: #334155;
-      font-size: 0.94rem;
+      font-size: 0.92rem;
     }
-    .prod-bullets li {
-      padding: 5px 0;
+    .prod-bullets li { padding: 4px 0; line-height: 1.45; }
+
+    .purchase-summary-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 18px;
     }
+    .qty-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+      border-bottom: 1px dashed #cbd5e1;
+    }
+    .qty-label { font-size: 0.88rem; font-weight: 700; color: #334155; }
+    .qty-ctrl {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      background: #ffffff;
+      overflow: hidden;
+    }
+    .qty-btn {
+      width: 32px;
+      height: 32px;
+      border: none;
+      background: #f1f5f9;
+      color: #0f172a;
+      font-size: 1.1rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .qty-btn:hover { background: #e2e8f0; }
+    .qty-val {
+      min-width: 36px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+    }
+    .total-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .total-label { font-size: 0.92rem; font-weight: 700; color: #475569; }
+    .total-price { font-size: 1.45rem; font-weight: 900; color: #dc2626; }
+
     .prod-cta-stack {
       display: flex;
       flex-direction: column;
       gap: 10px;
     }
-    .btn-shop-primary {
+    .btn-shop-buy {
       display: block;
+      width: 100%;
       text-align: center;
       background: linear-gradient(135deg, #111827, #1e293b);
       color: #ffc107;
-      font-weight: 800;
-      font-size: 1.02rem;
-      padding: 15px 20px;
+      font-weight: 900;
+      font-size: 1.08rem;
+      padding: 16px 22px;
       border-radius: 12px;
-      text-decoration: none;
       border: 2px solid #ffc107;
       cursor: pointer;
       transition: transform 0.2s, box-shadow 0.2s;
     }
-    .btn-shop-primary:hover {
+    .btn-shop-buy:hover {
       transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(17, 24, 39, 0.25);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.25);
     }
-    .btn-shop-naver {
+    .btn-shop-buy.compact {
+      width: auto;
+      padding: 13px 28px;
+      font-size: 1rem;
+      white-space: nowrap;
+    }
+    .btn-shop-yt {
       display: block;
       text-align: center;
-      background: #03c75a;
-      color: #ffffff;
+      background: #fff1f2;
+      color: #be123c;
+      border: 1px solid #fecdd3;
       font-weight: 800;
-      font-size: 0.98rem;
-      padding: 13px 20px;
+      font-size: 0.92rem;
+      padding: 12px 18px;
       border-radius: 12px;
       text-decoration: none;
-      transition: transform 0.2s;
     }
-    .btn-shop-naver:hover { transform: translateY(-2px); }
-    .cafe-card {
-      background: linear-gradient(135deg, #1e293b, #0f172a);
+    .btn-shop-yt:hover { background: #ffe4e6; }
+
+    /* 수록곡 미리듣기 */
+    .preview-section {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
       color: #f8fafc;
-      border-radius: 20px;
-      padding: 28px 32px;
+      border-radius: 22px;
+      padding: 28px 30px;
+      margin-bottom: 36px;
+      border: 1px solid rgba(255, 193, 7, 0.35);
+    }
+    .preview-header { margin-bottom: 18px; }
+    .preview-header h3 { font-size: 1.3rem; font-weight: 900; color: #ffc107; margin-bottom: 4px; }
+    .preview-header p { font-size: 0.9rem; color: #cbd5e1; }
+    .preview-list { display: flex; flex-direction: column; gap: 12px; }
+    .preview-item {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px;
+      padding: 14px 18px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 20px;
+      gap: 16px;
       flex-wrap: wrap;
-      margin-bottom: 48px;
-      border: 1px solid rgba(255, 193, 7, 0.3);
     }
+    .preview-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .preview-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(255, 193, 7, 0.2);
+      color: #ffc107;
+      font-weight: 900;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .preview-txt { display: flex; flex-direction: column; gap: 2px; }
+    .preview-title { font-size: 0.96rem; color: #ffffff; }
+    .preview-tag { font-size: 0.78rem; color: #94a3b8; }
+    .preview-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .preview-play-btn {
+      background: #ffc107;
+      color: #0f172a;
+      border: none;
+      font-weight: 900;
+      font-size: 0.84rem;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      min-width: 96px;
+    }
+    .preview-play-btn.playing {
+      background: #ef4444;
+      color: #ffffff;
+    }
+    .preview-audio-native {
+      height: 34px;
+      max-width: 240px;
+    }
+
+    /* 폴더 구성 & 상세 갤러리 */
+    .section-sub-title {
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: #0f172a;
+      margin-bottom: 18px;
+    }
+    .folder-section { margin-bottom: 42px; }
+    .folder-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+    .folder-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 20px 22px;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+    }
+    .folder-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .folder-card p { font-size: 0.9rem; color: #475569; line-height: 1.5; }
+
     .detail-gallery {
       max-width: 860px;
-      margin: 0 auto 56px;
+      margin: 0 auto 44px;
       text-align: center;
-    }
-    .detail-gallery h2 {
-      font-size: 1.6rem;
-      font-weight: 800;
-      margin-bottom: 20px;
-      color: #0f172a;
     }
     .detail-gallery img {
       width: 100%;
@@ -171,53 +541,234 @@
       border-radius: 16px;
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
     }
-    .order-box {
-      max-width: 720px;
-      margin: 0 auto;
+
+    .detail-bottom-cta {
       background: #f8fafc;
-      border: 2px solid #1e293b;
-      border-radius: 20px;
-      padding: 32px;
+      border: 2px solid #0f172a;
+      border-radius: 18px;
+      padding: 22px 26px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
     }
-    .order-box h2 {
-      font-size: 1.45rem;
-      font-weight: 800;
-      margin-bottom: 8px;
-      color: #0f172a;
+    .detail-bottom-sub {
+      display: block;
+      font-size: 0.85rem;
+      color: #64748b;
+      margin-top: 3px;
     }
-    .order-sub {
-      font-size: 0.92rem;
-      color: #475569;
+
+    /* 큰 결제창 모달 */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(4px);
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-overlay[hidden] { display: none; }
+    .checkout-modal {
+      background: #ffffff;
+      width: 100%;
+      max-width: 680px;
+      max-height: 92vh;
+      overflow-y: auto;
+      border-radius: 24px;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
+      border: 1px solid #e2e8f0;
+    }
+    .modal-header {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 20px 26px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+    .modal-header h2 { font-size: 1.2rem; font-weight: 900; color: #ffc107; margin: 0; }
+    .modal-close-btn {
+      background: rgba(255, 255, 255, 0.14);
+      border: none;
+      color: #ffffff;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1.25rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .modal-body { padding: 26px; }
+    .modal-prod-summary {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 14px 16px;
       margin-bottom: 22px;
     }
-    .order-grid {
+    .modal-prod-summary img {
+      width: 72px;
+      height: 72px;
+      object-fit: cover;
+      border-radius: 10px;
+      flex-shrink: 0;
+    }
+    .modal-prod-info { flex: 1; }
+    .modal-prod-title { font-weight: 800; font-size: 1rem; color: #0f172a; margin-bottom: 3px; }
+    .modal-prod-meta { font-size: 0.83rem; color: #64748b; }
+    .modal-prod-total { font-size: 1.25rem; font-weight: 900; color: #dc2626; white-space: nowrap; }
+
+    .pay-section-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 12px;
+    }
+    .pay-method-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 14px;
+      gap: 12px;
+      margin-bottom: 20px;
     }
-    .order-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
-    .order-field.full { grid-column: 1 / -1; }
-    .order-field label { font-size: 0.85rem; font-weight: 700; color: #334155; }
-    .order-field input, .order-field select {
-      padding: 11px 13px;
+    .pay-method-card {
+      text-align: left;
+      background: #ffffff;
+      border: 2px solid #cbd5e1;
+      border-radius: 14px;
+      padding: 16px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .pay-method-card strong { display: block; font-size: 0.98rem; color: #0f172a; margin-bottom: 4px; }
+    .pay-method-card span { display: block; font-size: 0.8rem; color: #64748b; line-height: 1.4; }
+    .pay-method-card.active {
+      border-color: #0f172a;
+      background: #fffbeb;
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.22);
+    }
+
+    .pay-panel {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .pay-panel p { font-size: 0.9rem; color: #334155; line-height: 1.55; margin-bottom: 14px; }
+    .btn-naver-pay {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: #03c75a;
+      color: #ffffff;
+      font-weight: 900;
+      font-size: 1.05rem;
+      padding: 16px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+    }
+    .btn-naver-pay:hover { background: #02b350; }
+
+    .bank-info-box {
+      background: #ffffff;
       border: 1px solid #cbd5e1;
-      border-radius: 10px;
-      font-size: 0.95rem;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      font-size: 0.88rem;
+      color: #1e293b;
+    }
+    .bank-info-box div { padding: 3px 0; }
+    .bank-form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .bank-field { display: flex; flex-direction: column; gap: 5px; }
+    .bank-field.full { grid-column: 1 / -1; }
+    .bank-field label { font-size: 0.82rem; font-weight: 700; color: #334155; }
+    .bank-field input {
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      font-size: 0.92rem;
       background: #ffffff;
     }
-    .order-status {
-      margin-top: 14px;
-      padding: 12px 16px;
-      border-radius: 10px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      display: none;
+    .bank-err {
+      color: #dc2626;
+      font-size: 0.85rem;
+      font-weight: 700;
+      min-height: 20px;
+      margin-bottom: 8px;
     }
-    .order-status.ok { display: block; background: #d1fae5; color: #065f46; }
-    .order-status.err { display: block; background: #fee2e2; color: #991b1b; }
+    .bank-result-box {
+      background: #ecfdf5;
+      border: 1px solid #10b981;
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .bank-result-box h4 { color: #065f46; font-size: 1.05rem; margin-bottom: 8px; }
+    .bank-order-pre {
+      background: #ffffff;
+      border: 1px solid #a7f3d0;
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 0.84rem;
+      white-space: pre-wrap;
+      color: #1e293b;
+      margin: 10px 0 14px;
+      font-family: inherit;
+    }
+    .bank-result-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn-secondary-sm {
+      flex: 1;
+      min-width: 150px;
+      text-align: center;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border: 1px solid #0f172a;
+      background: #ffffff;
+      color: #0f172a;
+      text-decoration: none;
+    }
+    .btn-primary-sm {
+      flex: 1;
+      min-width: 150px;
+      text-align: center;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border: none;
+      background: #0f172a;
+      color: #ffc107;
+      text-decoration: none;
+    }
+
     @media (max-width: 820px) {
       .product-showcase { grid-template-columns: 1fr; padding: 20px; }
-      .order-grid { grid-template-columns: 1fr; }
+      .pay-method-grid, .bank-form-grid { grid-template-columns: 1fr; }
+      .modal-prod-summary { flex-wrap: wrap; }
+      .preview-audio-native { max-width: 100%; width: 100%; }
     }
   </style>
 </head>
@@ -229,7 +780,7 @@
     <nav>
       <ul>
         <li><a href="index.html#home">홈</a></li>
-        <li><a href="shop.html" style="color: #d97706; font-weight: 800;">🛒 USB 쇼핑몰</a></li>
+        <li><a href="shop.html" style="color: #d97706; font-weight: 800;">🎵 음악 USB</a></li>
         <li><a href="index.html#playground">24시 AI 놀이터</a></li>
         <li><a href="index.html#services">주요 사업</a></li>
         <li><a href="index.html#contact">문의</a></li>
@@ -238,96 +789,110 @@
   </header>
 
   <section class="shop-page-hero">
-    <span class="shop-pill">하이래빗 공식 직거래 스토어 · 수수료 ZERO 혜택</span>
-    <h1>하이래빗 뮤직 USB 공식 쇼핑몰</h1>
-    <p>전곡 유한회사 하이래빗 자체 제작 창작 음원 · -14 LUFS 마스터링 · FAT32 전 차량 100% 호환</p>
+    <span class="shop-pill">유튜브 [알고리듬] 공식 음악 USB 스토어</span>
+    <h1>유튜브 알고리듬의 그 음악,<br /><span>이제 운전할 때 USB로 들으세요</span></h1>
+    <p>차에 꽂기만 하면 데이터 걱정 없이 자동 재생 · 발매 시기별 품번(Vol. 시리즈)으로 원하는 음악 USB를 골라 미리듣기 후 간편하게 결제하세요.</p>
   </section>
 
   <main class="shop-wrap">
-    <!-- 상품 A: 드라이브 USB 50곡 -->
-    <section class="product-showcase">
-      <div>
-        <img src="assets/usb_drive_thumb.jpg" alt="알고리듬 드라이브 뮤직 USB 50곡" />
+    <!-- 1. 상품 카탈로그 목록 뷰 -->
+    <section id="catalogView">
+      <div class="cat-bar">
+        <div class="cat-tabs" role="tablist" aria-label="음악 USB 카테고리">
+          <button type="button" class="cat-tab active" data-cat="all">전체 음악 USB</button>
+          <button type="button" class="cat-tab" data-cat="driving">🚗 드라이빙 음악 USB</button>
+          <button type="button" class="cat-tab" data-cat="cafe">☕ 카페·매장 음악 USB</button>
+        </div>
+        <span class="cat-hint">상품을 클릭하면 수록곡 미리듣기 · 상세 설명 · 결제창을 확인하실 수 있습니다.</span>
       </div>
-      <div>
-        <div class="prod-badge-row">
-          <span class="prod-badge gold">BEST · 신곡 50곡</span>
-          <span class="prod-badge green">무료배송</span>
-          <span class="prod-badge navy">USB-C 젠더 무료 증정</span>
-        </div>
-        <h2 class="prod-title">알고리듬 차량용 드라이브 뮤직 USB 50곡</h2>
-        <div class="prod-price-row">
-          <span class="prod-sale">28,900원</span>
-          <span class="prod-orig">39,000원</span>
-          <span class="prod-ship">전 상품 무료배송</span>
-        </div>
-        <ul class="prod-bullets">
-          <li>✔ <strong>1단계 간편 폴더</strong>: 신나는 드라이브 트로트 31곡 + 감성 발라드 19곡</li>
-          <li>✔ <strong>방송급 마스터링</strong>: 전곡 -14 LUFS 볼륨 평준화 · MP3 320kbps</li>
-          <li>✔ <strong>차량 화면 표시</strong>: ID3 곡 제목 · 하이래빗 정식 앨범 커버 내장</li>
-          <li>✔ <strong>전 차종 호환</strong>: KC인증 정품 16GB USB + 최신 차량용 USB-C 젠더 증정</li>
-          <li>✔ <strong>안심 A/S</strong>: 차량 인식 오류 시 1:1 점검 후 새 제품 무료 교환</li>
-        </ul>
-        <div class="prod-cta-stack">
-          <a href="#direct-order" class="btn-shop-primary">🛒 홈페이지 직접 주문하기 (수수료 없는 공식 직거래)</a>
-          <a href="https://smartstore.naver.com/" target="_blank" rel="noopener noreferrer" class="btn-shop-naver">N 네이버 스마트스토어 (하이래빗마켓) 바로가기</a>
-        </div>
-      </div>
+      <div id="productGrid" class="shop-grid"></div>
     </section>
 
-    <!-- 상품 B: 카페·매장 USB 237곡 -->
-    <section class="cafe-card">
-      <div>
-        <span class="prod-badge gold" style="display: inline-block; margin-bottom: 8px;">매장 · 카페 · 드라이브 대용량</span>
-        <h3 style="font-size: 1.35rem; margin-bottom: 6px;">☕ 알고리듬 카페 · 매장 BGM USB (총 237곡)</h3>
-        <p style="color: #cbd5e1; font-size: 0.92rem;">01_경쾌한 모닝·라운지(77곡) + 02_잔잔한 힐링·카페(160곡) · 저작권 걱정 없는 매장 음악 (-14 LUFS 마스터링 완료)</p>
-      </div>
-      <a href="#direct-order" class="btn-shop-primary" style="padding: 12px 22px; font-size: 0.92rem; white-space: nowrap;">카페 USB 주문·문의</a>
-    </section>
-
-    <!-- 상세페이지 이미지 2장 -->
-    <section class="detail-gallery">
-      <h2>상품 상세 정보 및 50곡 전체 트랙리스트</h2>
-      <img src="assets/usb_drive_detail1.jpg" alt="알고리듬 드라이브 뮤직 USB 핵심 혜택" />
-      <img src="assets/usb_drive_detail2.jpg" alt="50곡 전체 트랙리스트 및 필독 안내" />
-    </section>
-
-    <!-- 수수료 0원 공식 직거래 주문서 -->
-    <section class="order-box" id="direct-order">
-      <h2>📦 홈페이지 공식 직거래 주문서 (수수료 0원)</h2>
-      <p class="order-sub">아래 정보를 입력하고 주문 접수 버튼을 누르시면 하이래빗 공식 이메일(<strong>ceokim@high-rabbitltd.com</strong>)로 바로 주문서가 작성됩니다. 확인 후 입금 계좌 및 당일 출고 안내를 드립니다.</p>
-      <form id="directOrderForm" novalidate>
-        <div class="order-grid">
-          <div class="order-field">
-            <label for="orderProduct">상품 선택</label>
-            <select id="orderProduct" required>
-              <option value="드라이브 뮤직 USB 50곡 (28,900원 · 무료배송)">드라이브 뮤직 USB 50곡 (28,900원 · 무료배송)</option>
-              <option value="카페·매장 BGM USB 237곡 (별도 상담/예약)">카페·매장 BGM USB 237곡 (별도 상담/예약)</option>
-              <option value="드라이브 USB + 카페 USB 세트 구매 문의">드라이브 USB + 카페 USB 세트 구매 문의</option>
-            </select>
-          </div>
-          <div class="order-field">
-            <label for="orderQty">수량</label>
-            <input id="orderQty" type="number" min="1" max="50" value="1" required />
-          </div>
-          <div class="order-field">
-            <label for="orderName">수령인 성함</label>
-            <input id="orderName" type="text" maxlength="40" placeholder="홍길동" required />
-          </div>
-          <div class="order-field">
-            <label for="orderPhone">연락처</label>
-            <input id="orderPhone" type="tel" maxlength="20" placeholder="010-0000-0000" required />
-          </div>
-          <div class="order-field full">
-            <label for="orderAddr">배송 받으실 주소</label>
-            <input id="orderAddr" type="text" maxlength="200" placeholder="도로명 주소 및 상세 주소" required />
-          </div>
-        </div>
-        <button type="submit" class="btn-shop-primary" style="width: 100%; margin-top: 8px;">공식 직거래 주문서 접수하기 (이메일 발송 / 내용 복사)</button>
-        <div id="orderStatus" class="order-status" role="status" aria-live="polite"></div>
-      </form>
-    </section>
+    <!-- 2. 상품 상세 뷰 (상품 클릭 시 진입) -->
+    <section id="detailView" hidden></section>
   </main>
+
+  <!-- 3. 일반 쇼핑몰형 큰 결제 모달 -->
+  <div id="checkoutModal" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle">
+    <div class="checkout-modal">
+      <div class="modal-header">
+        <h2 id="checkoutModalTitle">💳 주문 / 결제 방법 선택</h2>
+        <button type="button" id="closeModalBtn" class="modal-close-btn" aria-label="결제창 닫기">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-prod-summary">
+          <img id="modalThumb" src="assets/usb_drive_thumb.jpg" alt="" />
+          <div class="modal-prod-info">
+            <div id="modalProdTitle" class="modal-prod-title"></div>
+            <div id="modalProdMeta" class="modal-prod-meta"></div>
+          </div>
+          <div id="modalTotalPrice" class="modal-prod-total"></div>
+        </div>
+
+        <div class="pay-section-title">원하시는 결제 수단을 선택해 주세요</div>
+        <div class="pay-method-grid">
+          <button type="button" class="pay-method-card active" data-method="card" aria-pressed="true">
+            <strong>💳 카드 · 네이버페이 · 간편결제</strong>
+            <span>신용/체크카드, 네이버페이, 할부, 실시간 계좌이체 안전결제</span>
+          </button>
+          <button type="button" class="pay-method-card" data-method="bank" aria-pressed="false">
+            <strong>🏦 계좌이체 · 무통장입금</strong>
+            <span>배송지 입력 후 계좌이체로 간편 주문 접수</span>
+          </button>
+        </div>
+
+        <!-- 패널 A: 카드 / 네이버페이 (스마트스토어 연동) -->
+        <div id="payPanelCard" class="pay-panel">
+          <p>
+            <strong>네이버 스마트스토어(하이래빗마켓)</strong> 안전결제 창에서 신용·체크카드, 네이버페이, 카카오/간편결제 및 배송 조회까지 한 번에 편리하게 결제하실 수 있습니다.
+          </p>
+          <a id="naverPayLink" class="btn-naver-pay" href="https://smartstore.naver.com/" target="_blank" rel="noopener noreferrer">
+            N 네이버 스마트스토어에서 안전결제하기 →
+          </a>
+        </div>
+
+        <!-- 패널 B: 계좌이체 / 무통장입금 -->
+        <div id="payPanelBank" class="pay-panel" hidden>
+          <div class="bank-info-box">
+            <div><strong>예금주:</strong> <span id="bankHolderText">유한회사 하이래빗</span></div>
+            <div><strong>입금 안내:</strong> <span id="bankAccountText"></span></div>
+          </div>
+          <form id="bankForm" novalidate>
+            <div class="bank-form-grid">
+              <div class="bank-field">
+                <label for="bkName">수령인 성함 *</label>
+                <input id="bkName" type="text" maxlength="40" placeholder="홍길동" required />
+              </div>
+              <div class="bank-field">
+                <label for="bkPhone">연락처 *</label>
+                <input id="bkPhone" type="tel" maxlength="20" placeholder="010-0000-0000" required />
+              </div>
+              <div class="bank-field full">
+                <label for="bkAddr">배송 주소 *</label>
+                <input id="bkAddr" type="text" maxlength="200" placeholder="도로명 주소 및 상세 주소" required />
+              </div>
+              <div class="bank-field full">
+                <label for="bkDepositor">입금자명 (수령인과 같으면 비워두셔도 됩니다)</label>
+                <input id="bkDepositor" type="text" maxlength="40" placeholder="입금하실 분 성함" />
+              </div>
+            </div>
+            <div id="bankErrorMsg" class="bank-err" role="alert"></div>
+            <button type="submit" class="btn-shop-buy">주문 접수 및 입금 안내 확인</button>
+          </form>
+
+          <div id="bankResultBox" class="bank-result-box" hidden>
+            <h4>✔ 주문 번호 <span id="bankOrderNo"></span> 가 생성되었습니다</h4>
+            <p style="margin-bottom: 6px;">아래 주문 내역을 이메일로 전송하시거나 복사해 보내주시면 확인 후 입금 계좌 및 출고 일정을 안내해 드립니다.</p>
+            <pre id="bankOrderSummary" class="bank-order-pre"></pre>
+            <div class="bank-result-actions">
+              <a id="sendOrderMailBtn" class="btn-primary-sm" href="#">이메일로 주문 접수하기</a>
+              <button type="button" id="copyOrderBtn" class="btn-secondary-sm">주문 내역 복사하기</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <footer id="contact">
     <div class="footer-info">
@@ -338,44 +903,7 @@
     <div class="copyright">© 2026 High Rabbit Ltd. All rights reserved.</div>
   </footer>
 
-  <script>
-    (function () {
-      const form = document.getElementById('directOrderForm');
-      const statusEl = document.getElementById('orderStatus');
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        const product = document.getElementById('orderProduct').value.trim();
-        const qty = parseInt(document.getElementById('orderQty').value, 10);
-        const name = document.getElementById('orderName').value.trim();
-        const phone = document.getElementById('orderPhone').value.trim();
-        const addr = document.getElementById('orderAddr').value.trim();
-
-        if (!name || !phone || !addr || isNaN(qty) || qty < 1 || qty > 50) {
-          statusEl.className = 'order-status err';
-          statusEl.textContent = '성함, 연락처, 배송 주소, 수량(1~50)을 정확히 입력해 주세요.';
-          return;
-        }
-
-        const summary = [
-          '[하이래빗 공식 직거래 USB 주문서]',
-          '상품: ' + product,
-          '수량: ' + qty + '개',
-          '수령인: ' + name,
-          '연락처: ' + phone,
-          '배송지: ' + addr
-        ].join('\n');
-
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(summary).catch(function () {});
-        }
-        statusEl.className = 'order-status ok';
-        statusEl.textContent = '주문 내용이 복사되었으며 이메일 작성 창이 열립니다. (이메일 앱이 안 열리면 ceokim@high-rabbitltd.com 으로 복사된 내용을 붙여넣어 보내주세요!)';
-
-        const subject = encodeURIComponent('[하이래빗 USB 주문] ' + name + '님 (' + qty + '개)');
-        const body = encodeURIComponent(summary);
-        window.location.href = 'mailto:ceokim@high-rabbitltd.com?subject=' + subject + '&body=' + body;
-      });
-    })();
-  </script>
+  <script src="shop-data.js"></script>
+  <script src="shop.js"></script>
 </body>
 </html>
