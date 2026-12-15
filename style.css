@@ -1666,3 +1666,75 @@ nav a.header-cta::after {
         grid-template-columns: 1fr;
     }
 }
+
+/* 2026-12-15 Mobile Above-the-Fold Optimization (Buy Now visible without scrolling) */
+@media (max-width: 768px) {
+    header {
+        padding: 0.45rem 4% !important;
+        gap: 6px !important;
+    }
+    .logo img {
+        height: 34px !important;
+    }
+    .nav-shop-cta {
+        padding: 5px 11px !important;
+        font-size: 0.78rem !important;
+    }
+    .usb-hero {
+        padding: 12px 4% 22px !important;
+    }
+    .usb-hero-top-title {
+        margin-bottom: 10px !important;
+    }
+    .usb-hero-top-title h1 {
+        font-size: 1.24rem !important;
+        line-height: 1.26 !important;
+    }
+    .usb-hero-split {
+        gap: 14px !important;
+    }
+    .usb-hero-subline {
+        font-size: 0.96rem !important;
+        margin-bottom: 4px !important;
+    }
+    .usb-hero-pill-line {
+        font-size: 0.78rem !important;
+        padding: 3px 10px !important;
+        margin-bottom: 10px !important;
+    }
+    .usb-feature-list {
+        gap: 6px !important;
+        margin-bottom: 10px !important;
+    }
+    .usb-feature-list li {
+        padding: 7px 11px !important;
+        border-radius: 10px !important;
+    }
+    .usb-feature-list li strong {
+        font-size: 0.88rem !important;
+    }
+    .usb-feature-list li span {
+        font-size: 0.76rem !important;
+    }
+    .usb-price-strip {
+        margin-bottom: 8px !important;
+        gap: 8px !important;
+    }
+    .usb-price-now {
+        font-size: 1.45rem !important;
+    }
+    .usb-price-ship {
+        font-size: 0.82rem !important;
+    }
+    .usb-big-cta-bar {
+        padding: 13px 18px !important;
+        border-radius: 12px !important;
+    }
+    .usb-big-cta-title {
+        font-size: 1.06rem !important;
+    }
+    .usb-big-cta-sub {
+        margin-top: 6px !important;
+        font-size: 0.78rem !important;
+    }
+}
