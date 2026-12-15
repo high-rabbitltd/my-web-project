@@ -9,8 +9,8 @@ window.HIRABBIT_STORE_CONFIG = {
   csEmail: 'ceokim@high-rabbitltd.com',
   // 무통장입금 계좌 안내 (실제 입금 계좌 확정 시 아래 값만 수정하면 결제창에 즉시 반영됩니다)
   bankTransfer: {
-    bankName: '입금 계좌 안내',
-    accountNumber: '주문 확인 후 문자·이메일로 전용 입금 계좌를 안내해 드립니다.',
+    bankName: 'NH농협',
+    accountNumber: 'NH농협 351-1403-0134-33',
     accountHolder: '유한회사 하이래빗'
   }
 };
