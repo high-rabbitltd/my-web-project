@@ -482,10 +482,17 @@
     });
   });
 
-  // 결제 수단 전환 이벤트
+  // 결제 수단 전환 이벤트 (카드·네이버페이 클릭 시 즉시 스마트스토어 상품 결제창 연결)
   document.querySelectorAll('.pay-method-card').forEach(function (card) {
     card.addEventListener('click', function () {
-      selectPayMethod(card.getAttribute('data-method'));
+      const method = card.getAttribute('data-method');
+      selectPayMethod(method);
+      if (method === 'card' && currentProduct) {
+        const targetUrl = currentProduct.naverProductUrl || config.naverStoreHomeUrl || 'https://smartstore.naver.com/highrabbit/products/13952320297';
+        if (/^https:\/\/smartstore\.naver\.com\//.test(targetUrl)) {
+          window.open(targetUrl, '_blank', 'noopener,noreferrer');
+        }
+      }
     });
   });
 
