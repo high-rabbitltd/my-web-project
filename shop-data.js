@@ -35,7 +35,7 @@ window.HIRABBIT_PRODUCTS = [
     price: 28900,
     origPrice: 39000,
     shipping: '무료배송 · 당일/익일 출고',
-    thumb: 'assets/usb_drive_thumb.jpg',
+    thumb: 'assets/usb_engraved_thumb.jpg',
     detailImages: [
       {
         src: 'assets/usb_drive_detail1.jpg',

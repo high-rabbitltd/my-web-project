@@ -1,16 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Montserrat:wght@700;800;900&display=swap');
 
 :root {
-    --primary: #09090b;
-    --secondary: #6366f1; /* Modern Electric Indigo */
+    --primary: #0f172a;
+    --secondary: #2563eb; /* Crisp Modern Blue */
     --accent: #f8fafc;
     --text-main: #0f172a;
-    --text-muted: #64748b;
-    --bg-light: #fafafa;
+    --text-muted: #475569;
+    --bg-light: #ffffff;
     --white: #ffffff;
-    --glass: rgba(255, 255, 255, 0.86);
-    --card-shadow: 0 12px 32px -8px rgba(15, 23, 42, 0.08), 0 4px 12px -4px rgba(15, 23, 42, 0.04);
-    --transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    --glass: rgba(255, 255, 255, 0.94);
+    --card-shadow: 0 10px 28px -8px rgba(15, 23, 42, 0.08), 0 4px 10px -4px rgba(15, 23, 42, 0.04);
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 * {
@@ -1078,99 +1078,107 @@ nav a.header-cta::after {
 
 
 /* =====================================================================
-   2026-12 Homepage Overhaul: Modern Aurora Obsidian + Glass UI
+   2026-12 Homepage Overhaul: Crisp White Minimal + 3-Image USB Showcase
    ===================================================================== */
 .nav-shop-cta {
-    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    background: #2563eb;
     color: #ffffff !important;
-    padding: 8px 17px;
+    padding: 9px 18px;
     border-radius: 999px;
-    font-weight: 700 !important;
-    font-size: 0.86rem !important;
-    box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35);
+    font-weight: 800 !important;
+    font-size: 0.9rem !important;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
     white-space: nowrap;
 }
 .nav-shop-cta::after {
     display: none !important;
 }
 .nav-shop-cta:hover {
+    background: #1d4ed8;
     color: #ffffff !important;
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.5);
+    box-shadow: 0 6px 18px rgba(37, 99, 235, 0.35);
 }
 
 .usb-hero {
     min-height: auto;
-    padding: 58px 6% 54px;
-    background:
-        radial-gradient(circle at 14% 22%, rgba(99, 102, 241, 0.26) 0%, transparent 46%),
-        radial-gradient(circle at 86% 18%, rgba(168, 85, 247, 0.22) 0%, transparent 44%),
-        radial-gradient(circle at 60% 92%, rgba(56, 189, 248, 0.14) 0%, transparent 42%),
-        linear-gradient(160deg, #07080f 0%, #0d1021 55%, #090b14 100%);
-    color: #f8fafc;
+    padding: 52px 6% 48px;
+    background: linear-gradient(180deg, #f8fafc 0%, #ffffff 65%);
+    color: #0f172a;
     position: relative;
     overflow: hidden;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid #e2e8f0;
 }
 .usb-hero-inner {
     max-width: 1180px;
     margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1.15fr 0.85fr;
-    gap: 40px;
-    align-items: center;
+    display: block;
+    text-align: center;
+}
+.usb-hero-copy {
+    max-width: 860px;
+    margin: 0 auto 36px;
 }
 .usb-hero-badge {
     display: inline-block;
-    background: rgba(99, 102, 241, 0.16);
-    border: 1px solid rgba(165, 180, 252, 0.38);
-    color: #c7d2fe;
-    padding: 6px 14px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1d4ed8;
+    padding: 6px 16px;
     border-radius: 999px;
-    font-size: 0.8rem;
-    font-weight: 700;
+    font-size: 0.85rem;
+    font-weight: 800;
     margin-bottom: 16px;
-    letter-spacing: -0.1px;
 }
 .usb-hero-copy h1 {
-    font-size: clamp(1.5rem, 2.5vw, 2.15rem);
+    font-size: clamp(1.65rem, 3.2vw, 2.55rem);
     font-weight: 900;
     line-height: 1.32;
     margin-bottom: 14px;
-    letter-spacing: -0.7px;
-    color: #ffffff;
+    letter-spacing: -0.8px;
+    color: #0f172a;
     word-break: keep-all;
 }
 .usb-hero-copy h1 span {
-    background: linear-gradient(90deg, #a5b4fc 0%, #d8b4fe 52%, #7dd3fc 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: #2563eb;
+}
+.usb-hero-subline {
+    font-size: 1.12rem;
+    font-weight: 800;
+    color: #1e293b;
+    background: #f1f5f9;
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 999px;
+    margin: 0 0 16px;
+    border: 1px solid #e2e8f0;
 }
 .usb-hero-desc {
-    color: #94a3b8;
-    font-size: 0.96rem;
-    line-height: 1.65;
+    color: #475569;
+    font-size: 1rem;
+    line-height: 1.7;
     margin-bottom: 20px;
 }
 .usb-hero-tags {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 8px;
     margin-bottom: 24px;
 }
 .usb-hero-tags span {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    color: #e2e8f0;
-    padding: 6px 12px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: #0f172a;
+    padding: 7px 14px;
     border-radius: 999px;
-    font-size: 0.8rem;
-    font-weight: 600;
+    font-size: 0.86rem;
+    font-weight: 700;
 }
 .usb-hero-actions {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 12px;
     align-items: center;
 }
@@ -1178,88 +1186,102 @@ nav a.header-cta::after {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    background: #2563eb;
     color: #ffffff;
     font-weight: 800;
-    font-size: 0.98rem;
-    padding: 14px 26px;
+    font-size: 1.05rem;
+    padding: 15px 30px;
     border-radius: 14px;
     text-decoration: none;
-    box-shadow: 0 10px 26px rgba(99, 102, 241, 0.42);
-    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 8px 22px rgba(37, 99, 235, 0.28);
+    transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
 }
 .usb-btn-main:hover {
+    background: #1d4ed8;
     transform: translateY(-2px);
-    box-shadow: 0 14px 32px rgba(139, 92, 246, 0.55);
+    box-shadow: 0 12px 28px rgba(37, 99, 235, 0.36);
 }
 .usb-btn-sub {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    background: rgba(255, 255, 255, 0.06);
-    color: #f1f5f9;
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    font-weight: 700;
-    font-size: 0.92rem;
-    padding: 13px 20px;
+    background: #ffffff;
+    color: #0f172a;
+    border: 2px solid #0f172a;
+    font-weight: 800;
+    font-size: 1rem;
+    padding: 13px 24px;
     border-radius: 14px;
     text-decoration: none;
-    transition: background 0.2s, border-color 0.2s;
+    transition: background 0.2s, color 0.2s, transform 0.2s;
 }
 .usb-btn-sub:hover {
-    background: rgba(255, 255, 255, 0.12);
-    border-color: rgba(165, 180, 252, 0.45);
+    background: #0f172a;
+    color: #ffffff;
+    transform: translateY(-2px);
 }
 
-.usb-hero-card {
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 22px;
-    padding: 18px;
-    text-align: center;
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
-    transition: border-color 0.25s, transform 0.25s;
+/* 스마트스토어 이미지 3장 나열 쇼케이스 */
+.usb-gallery-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1120px;
+    margin: 0 auto;
+    text-align: left;
 }
-.usb-hero-card:hover {
-    border-color: rgba(129, 140, 248, 0.55);
-    transform: translateY(-3px);
-}
-.usb-hero-card a {
+.usb-gallery-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
     text-decoration: none;
-    color: inherit;
-    display: block;
+    color: #0f172a;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    transition: transform 0.22s, box-shadow 0.22s, border-color 0.22s;
+    display: flex;
+    flex-direction: column;
 }
-.usb-hero-card img {
+.usb-gallery-card:hover {
+    transform: translateY(-5px);
+    border-color: #2563eb;
+    box-shadow: 0 16px 34px rgba(37, 99, 235, 0.14);
+}
+.usb-gallery-card img {
     width: 100%;
-    max-width: 360px;
     aspect-ratio: 1 / 1;
     object-fit: cover;
-    border-radius: 16px;
-    margin: 0 auto 14px;
     display: block;
-    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.5);
+    background: #f8fafc;
 }
-.usb-card-meta {
+.usb-gallery-cap {
+    padding: 16px 18px 18px;
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 4px 6px 0;
-    font-size: 0.92rem;
+    flex-direction: column;
+    gap: 4px;
 }
-.usb-card-price {
-    color: #a5b4fc;
+.usb-gallery-cap strong {
+    font-size: 1rem;
+    font-weight: 800;
+    color: #0f172a;
+}
+.usb-gallery-cap span {
+    font-size: 0.86rem;
+    color: #475569;
+}
+.usb-gallery-price {
+    margin-top: 6px;
+    font-size: 1rem;
     font-weight: 900;
-    font-size: 1.15rem;
+    color: #2563eb !important;
 }
 
-/* Compact 24h AI Playground (Seamless Obsidian Matte) */
+/* Compact 24h AI Playground (Clean White / Soft Slate) */
 .playground-section {
-    background: #0b0d17;
-    color: #f8fafc;
-    padding: 48px 6% 54px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    background: #f8fafc;
+    color: #0f172a;
+    padding: 52px 6% 56px;
+    border-bottom: 1px solid #e2e8f0;
 }
 .playground-wrap {
     max-width: 1180px;
@@ -1273,7 +1295,7 @@ nav a.header-cta::after {
     gap: 12px;
     margin-bottom: 24px;
     padding-bottom: 14px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid #e2e8f0;
 }
 .pg-header-left {
     display: flex;
@@ -1282,8 +1304,8 @@ nav a.header-cta::after {
 }
 .pg-header-left h2 {
     font-size: 1.55rem;
-    font-weight: 800;
-    color: #ffffff;
+    font-weight: 900;
+    color: #0f172a;
     margin: 0;
 }
 .pg-header-left video {
@@ -1291,12 +1313,12 @@ nav a.header-cta::after {
     height: 56px;
     object-fit: cover;
     border-radius: 14px;
-    border: 1.5px solid rgba(129, 140, 248, 0.6);
+    border: 2px solid #2563eb;
 }
 .pg-group-title {
-    font-size: 1.02rem;
+    font-size: 1.05rem;
     font-weight: 800;
-    color: #c7d2fe;
+    color: #0f172a;
     margin: 22px 0 12px;
     display: flex;
     align-items: center;
@@ -1308,23 +1330,24 @@ nav a.header-cta::after {
     gap: 14px;
 }
 .pg-card-3 {
-    background: rgba(255, 255, 255, 0.035);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
     border-radius: 16px;
-    padding: 14px;
+    padding: 15px;
     display: flex;
     gap: 12px;
     align-items: center;
-    transition: transform 0.2s, border-color 0.2s, background 0.2s;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
 }
 .pg-card-3:hover {
     transform: translateY(-2px);
-    border-color: rgba(129, 140, 248, 0.55);
-    background: rgba(99, 102, 241, 0.08);
+    border-color: #2563eb;
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.1);
 }
 .pg-card-3.featured {
-    border-color: rgba(129, 140, 248, 0.42);
-    background: rgba(99, 102, 241, 0.07);
+    border-color: #93c5fd;
+    background: #ffffff;
 }
 .pg-card-3 img {
     width: 64px;
@@ -1332,16 +1355,16 @@ nav a.header-cta::after {
     border-radius: 12px;
     object-fit: cover;
     flex-shrink: 0;
-    border: 1px solid rgba(255, 255, 255, 0.12);
+    border: 1px solid #e2e8f0;
 }
 .pg-card-body {
     min-width: 0;
     flex: 1;
 }
 .pg-card-body h4 {
-    font-size: 0.94rem;
+    font-size: 0.96rem;
     font-weight: 800;
-    color: #ffffff;
+    color: #0f172a;
     margin-bottom: 4px;
     display: flex;
     align-items: center;
@@ -1349,22 +1372,22 @@ nav a.header-cta::after {
     flex-wrap: wrap;
 }
 .pg-tag-mini {
-    font-size: 0.68rem;
+    font-size: 0.7rem;
     font-weight: 700;
-    padding: 2px 7px;
+    padding: 2px 8px;
     border-radius: 999px;
-    background: rgba(99, 102, 241, 0.22);
-    color: #c7d2fe;
+    background: #eff6ff;
+    color: #1d4ed8;
 }
 .pg-tag-mini.sub {
-    background: rgba(148, 163, 184, 0.18);
-    color: #cbd5e1;
+    background: #f1f5f9;
+    color: #475569;
 }
 .pg-card-body p {
-    font-size: 0.78rem;
-    color: #94a3b8;
+    font-size: 0.82rem;
+    color: #475569;
     line-height: 1.45;
-    margin-bottom: 8px;
+    margin-bottom: 9px;
 }
 .pg-card-btns {
     display: flex;
@@ -1372,25 +1395,25 @@ nav a.header-cta::after {
     flex-wrap: wrap;
 }
 .pg-btn-xs {
-    font-size: 0.74rem;
-    font-weight: 700;
-    padding: 5px 11px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    padding: 6px 12px;
     border-radius: 8px;
     text-decoration: none;
     color: #ffffff;
     display: inline-block;
 }
-.pg-btn-xs.yt { background: #e11d48; }
+.pg-btn-xs.yt { background: #dc2626; }
 .pg-btn-xs.web { background: #2563eb; }
 .pg-btn-xs.app { background: #059669; }
-.pg-btn-xs.shop { background: linear-gradient(135deg, #6366f1, #8b5cf6); color: #ffffff; }
+.pg-btn-xs.shop { background: #0f172a; color: #ffffff; }
 
 @media (max-width: 980px) {
-    .usb-hero-inner { grid-template-columns: 1fr; text-align: center; }
-    .usb-hero-tags, .usb-hero-actions { justify-content: center; }
+    .usb-gallery-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .pg-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
+    .usb-gallery-3 { grid-template-columns: 1fr; }
     .pg-grid-3 { grid-template-columns: 1fr; }
 }
 
