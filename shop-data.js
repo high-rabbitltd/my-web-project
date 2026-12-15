@@ -42,7 +42,7 @@ window.HIRABBIT_PRODUCTS = [
         alt: '알고리듬 드라이빙 음악 USB Vol.01 핵심 혜택 및 구성 안내'
       },
       {
-        src: 'assets/usb_drive_detail2.jpg',
+        src: 'assets/usb_drive_detail2.jpg?v=3',
         alt: '알고리듬 드라이빙 음악 USB Vol.01 50곡 전체 트랙리스트 및 필독 안내'
       }
     ],
