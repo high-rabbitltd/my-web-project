@@ -26,7 +26,7 @@ window.HIRABBIT_PRODUCTS = [
     badges: [
       { text: 'BEST · 50곡', tone: 'gold' },
       { text: '무료배송', tone: 'green' },
-      { text: 'USB-C 젠더 증정', tone: 'navy' }
+      { text: 'USB-A·C 듀얼 일체형', tone: 'navy' }
     ],
     title: '알고리듬 드라이빙 음악 USB Vol.01 (50곡)',
     shortTitle: '드라이빙 음악 USB Vol.01 (50곡)',
@@ -54,7 +54,7 @@ window.HIRABBIT_PRODUCTS = [
       { strong: '1단계 간편 폴더', text: '신나는 드라이브 트로트 31곡 + 감성 발라드 19곡 (총 50곡)' },
       { strong: '방송급 마스터링', text: '전곡 -14 LUFS 볼륨 평준화 · MP3 320kbps 고음질' },
       { strong: '차량 화면 표시', text: 'ID3 곡 제목 · 하이래빗 정식 앨범 커버 내장' },
-      { strong: '전 차종 100% 호환', text: 'FAT32 포맷 · KC인증 정품 16GB USB + 차량용 USB-C 젠더 증정' },
+      { strong: '전 차종 100% 호환', text: 'FAT32 포맷 · KC인증 정품 16GB USB-A·C 듀얼 메탈 일체형 (별도 젠더 불필요)' },
       { strong: '안심 1:1 A/S', text: '차량 인식 오류 시 1:1 점검 후 새 제품 무료 교환' }
     ],
     folders: [
