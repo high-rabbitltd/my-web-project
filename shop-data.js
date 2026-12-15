@@ -5,7 +5,7 @@
  */
 window.HIRABBIT_STORE_CONFIG = {
   brandName: '하이래빗 음악 USB 스토어',
-  naverStoreHomeUrl: 'https://smartstore.naver.com/',
+  naverStoreHomeUrl: 'https://smartstore.naver.com/highrabbit',
   csEmail: 'ceokim@high-rabbitltd.com',
   // 무통장입금 계좌 안내 (실제 입금 계좌 확정 시 아래 값만 수정하면 결제창에 즉시 반영됩니다)
   bankTransfer: {
@@ -46,7 +46,7 @@ window.HIRABBIT_PRODUCTS = [
         alt: '알고리듬 드라이빙 음악 USB Vol.01 50곡 전체 트랙리스트 및 필독 안내'
       }
     ],
-    naverProductUrl: 'https://smartstore.naver.com/',
+    naverProductUrl: 'https://smartstore.naver.com/highrabbit/products/13952320297',
     youtubeChannelUrl: 'https://www.youtube.com/@Algorhythm_Music3',
     youtubeChannelLabel: '유튜브 [알고리듬] 채널에서 전체 감상',
     bullets: [
@@ -111,7 +111,7 @@ window.HIRABBIT_PRODUCTS = [
     shipping: '무료배송 · 맞춤 상담 지원',
     thumb: 'assets/algorhythm_cafe.png',
     detailImages: [],
-    naverProductUrl: 'https://smartstore.naver.com/',
+    naverProductUrl: 'https://smartstore.naver.com/highrabbit/products/13952320297',
     youtubeChannelUrl: 'https://www.youtube.com/channel/UCZXLtN4TpRFKhObOzaxytZw',
     youtubeChannelLabel: '유튜브 [알고리듬 카페] 채널에서 전체 감상',
     bullets: [
