@@ -1216,7 +1216,7 @@ nav a.header-cta::after {
 
 .usb-hero {
     min-height: auto;
-    padding: 18px 6% 30px;
+    padding: 20px 6% 32px;
     background: #ffffff;
     color: #0f172a;
     position: relative;
@@ -1227,131 +1227,145 @@ nav a.header-cta::after {
 .usb-hero-inner {
     max-width: 1120px;
     margin: 0 auto;
-    display: block;
+}
+
+.usb-hero-top-title {
     text-align: center;
+    margin-bottom: 22px;
 }
 
-.usb-hero-copy {
-    max-width: 960px;
-    margin: 0 auto 16px;
-}
-
-.usb-hero-copy h1 {
-    font-size: clamp(1.45rem, 2.7vw, 2.2rem);
+.usb-hero-top-title h1 {
+    font-size: clamp(1.45rem, 2.7vw, 2.25rem);
     font-weight: 900;
-    line-height: 1.25;
-    margin-bottom: 6px;
+    line-height: 1.28;
+    margin: 0;
     letter-spacing: -0.8px;
     color: #0f172a;
     word-break: keep-all;
 }
 
-.usb-hero-copy h1 span {
+.usb-hero-top-title h1 span {
     color: #2563eb;
 }
 
+.usb-hero-split {
+    display: grid;
+    grid-template-columns: 1fr 1.08fr;
+    gap: 32px;
+    align-items: center;
+}
+
+.usb-hero-left {
+    text-align: left;
+}
+
 .usb-hero-subline {
-    font-size: 1rem;
-    font-weight: 800;
-    color: #334155;
-    margin: 0;
+    font-size: 1.15rem;
+    font-weight: 900;
+    color: #0f172a;
+    margin-bottom: 8px;
     word-break: keep-all;
 }
 
-/* 이미지 3장 나열 쇼케이스 (특징 강조) */
-.usb-gallery-3 {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 16px;
-    max-width: 1080px;
-    margin: 0 auto 16px;
-    text-align: center;
+.usb-hero-pill-line {
+    display: inline-block;
+    font-size: 0.9rem;
+    font-weight: 800;
+    color: #1d4ed8;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    padding: 5px 14px;
+    border-radius: 999px;
+    margin-bottom: 16px;
 }
 
-.usb-gallery-card {
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 18px;
-    overflow: hidden;
-    color: #0f172a;
-    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+.usb-feature-list {
+    list-style: none;
+    margin: 0 0 18px;
+    padding: 0;
     display: flex;
     flex-direction: column;
+    gap: 10px;
 }
 
-.usb-gallery-card img {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    display: block;
+.usb-feature-list li {
     background: #f8fafc;
-}
-
-.usb-gallery-cap {
-    padding: 13px 14px 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 11px 14px;
     display: flex;
     flex-direction: column;
-    gap: 4px;
+    gap: 2px;
 }
 
-.usb-gallery-cap strong {
-    font-size: 1.12rem;
+.usb-feature-list li strong {
+    font-size: 1.02rem;
     font-weight: 900;
     color: #0f172a;
-    letter-spacing: -0.4px;
 }
 
-.usb-gallery-cap span {
+.usb-feature-list li span {
     font-size: 0.86rem;
     font-weight: 600;
     color: #475569;
 }
 
-/* 하단 통합 대형 구매 바 */
-.usb-big-cta-wrap {
-    max-width: 1080px;
-    margin: 0 auto;
+.usb-price-strip {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.usb-price-now {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: #dc2626;
+}
+
+.usb-price-ship {
+    font-size: 0.9rem;
+    font-weight: 800;
+    color: #059669;
+}
+
+.usb-price-sku {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #64748b;
 }
 
 .usb-big-cta-bar {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 16px;
-    flex-wrap: wrap;
     width: 100%;
     background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
     color: #ffffff;
     text-decoration: none;
-    padding: 18px 28px;
-    border-radius: 16px;
-    box-shadow: 0 10px 26px rgba(37, 99, 235, 0.3);
+    padding: 17px 24px;
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.28);
     transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .usb-big-cta-bar:hover {
     transform: translateY(-2px);
-    box-shadow: 0 14px 32px rgba(37, 99, 235, 0.42);
+    box-shadow: 0 14px 30px rgba(37, 99, 235, 0.4);
 }
 
 .usb-big-cta-title {
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     font-weight: 900;
     letter-spacing: -0.4px;
 }
 
-.usb-big-cta-meta {
-    font-size: 0.95rem;
-    font-weight: 700;
-    background: rgba(255, 255, 255, 0.18);
-    padding: 5px 14px;
-    border-radius: 999px;
-}
-
 .usb-big-cta-sub {
-    margin-top: 9px;
-    font-size: 0.88rem;
+    margin-top: 10px;
+    font-size: 0.86rem;
     color: #64748b;
+    text-align: center;
 }
 
 .usb-big-cta-sub a {
@@ -1362,6 +1376,51 @@ nav a.header-cta::after {
 
 .usb-big-cta-sub a:hover {
     text-decoration: underline;
+}
+
+/* 오른쪽 3장 이미지 콜라주 */
+.usb-hero-right {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.usb-img-main {
+    grid-column: 1 / -1;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+    background: #f8fafc;
+}
+
+.usb-img-main img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    display: block;
+}
+
+.usb-img-sub {
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+    background: #f8fafc;
+}
+
+.usb-img-sub img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 860px) {
+    .usb-hero-split {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
 }
 
 /* Compact 24h AI Playground (Clean White / Soft Slate) */
