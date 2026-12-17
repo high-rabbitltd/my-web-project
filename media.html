@@ -1,183 +1,284 @@
 <!DOCTYPE html>
-<html lang="ko"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>미디어 콘텐츠 | 유한회사 하이래빗</title>
-<meta content="index, follow" name="robots"/>
-<meta content="세상의 모든 히스 아카이브을 재미있게 전달하는 하이래빗의 미디어 콘텐츠. 유튜브 채널 '히스 아카이브' 프로젝트를 소개합니다." name="description"/>
-<meta content="하이래빗, 미디어 콘텐츠, 유튜브, 히스 아카이브, 영상 제작, 콘텐츠 기획" name="keywords"/>
-<link href="https://high-rabbitltd.com/media.html" rel="canonical"/>
-<link href="style.css" rel="stylesheet"/>
-<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
-<style>
-        :root {
-            --primary-page: #006666; /* CI Option 1 Style */
-            --secondary-page: #00a8a8;
-        }
-        
-        .media-hero {
-            padding: 100px 8%;
-            background: linear-gradient(135deg, #0f172a 0%, #004d4d 100%);
-            color: white;
-            text-align: center;
-        }
-
-        .channel-info {
-            display: grid;
-            grid-template-columns: 1fr 1.5fr;
-            gap: 40px;
-            padding: 60px 8%;
-            align-items: center;
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        .channel-image img {
-            width: 100%;
-            max-width: 300px;
-            display: block;
-            margin: 0 auto;
-            border-radius: 24px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-        }
-
-        .channel-text h2 {
-            font-size: 2rem;
-            font-family: 'Montserrat', sans-serif;
-            margin-bottom: 0.8rem;
-            color: var(--primary-page);
-        }
-
-        .channel-text p {
-            font-size: 1rem;
-            color: #475569;
-            margin-bottom: 1rem;
-            line-height: 1.5;
-        }
-
-        .youtube-badge {
-            display: inline-block;
-            background: #ff0000;
-            color: white;
-            padding: 6px 12px;
-            border-radius: 6px;
-            font-size: 0.8rem;
-            font-weight: 700;
-            margin-bottom: 1rem;
-        }
-
-        .back-home {
-            margin-top: 50px;
-            display: inline-block;
-            color: var(--primary);
-            text-decoration: none;
-            font-weight: 700;
-        }
-
-        @media (max-width: 768px) {
-            .channel-info {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-        }
-    </style>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>미디어 콘텐츠 | 유한회사 하이래빗</title>
+  <meta content="index, follow" name="robots"/>
+  <meta content="히스 아카이브, 휴먼 아카이브, COMBAT IRON, 알고리듬, 알고리듬 카페 — 유한회사 하이래빗이 기획·운영하는 5개 공식 유튜브 채널을 소개합니다." name="description"/>
+  <link href="https://high-rabbitltd.com/media.html" rel="canonical"/>
+  <link href="style.css?v=20261215m1" rel="stylesheet"/>
+  <style>
+    .sub-hero {
+      padding: 46px 6% 36px;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #ffffff;
+      text-align: center;
+    }
+    .sub-hero-pill {
+      display: inline-block;
+      background: rgba(220, 38, 38, 0.2);
+      border: 1px solid rgba(248, 113, 113, 0.5);
+      color: #fca5a5;
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      margin-bottom: 10px;
+    }
+    .sub-hero h1 {
+      font-size: clamp(1.55rem, 3vw, 2.2rem);
+      font-weight: 900;
+      margin-bottom: 8px;
+      letter-spacing: -0.5px;
+    }
+    .sub-hero p {
+      color: #cbd5e1;
+      font-size: 0.94rem;
+      max-width: 640px;
+      margin: 0 auto;
+      line-height: 1.55;
+    }
+    .sub-wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .ch-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .ch-card {
+      display: grid;
+      grid-template-columns: 168px 1fr;
+      gap: 24px;
+      align-items: center;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 18px;
+      padding: 20px 24px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .ch-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
+    }
+    .ch-card.featured {
+      border-color: #cbd5e1;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    }
+    .ch-thumb {
+      width: 168px;
+      height: 168px;
+      border-radius: 16px;
+      object-fit: cover;
+      display: block;
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.12);
+    }
+    .ch-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .ch-badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: #ffffff;
+      background: #dc2626;
+    }
+    .ch-badge.global { background: #1d4ed8; }
+    .ch-badge.music { background: #7c3aed; }
+    .ch-badge.cafe { background: #b45309; }
+    .ch-badge.human { background: #0f766e; }
+    .ch-body h2 {
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: #0f172a;
+      margin: 0 0 8px;
+    }
+    .ch-body p {
+      font-size: 0.93rem;
+      color: #475569;
+      line-height: 1.6;
+      margin: 0 0 14px;
+    }
+    .ch-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .ch-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-size: 0.86rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: opacity 0.18s;
+    }
+    .ch-btn:hover { opacity: 0.9; }
+    .ch-btn.yt { background: #dc2626; color: #ffffff; }
+    .ch-btn.shop { background: #0f172a; color: #fde047; }
+    .back-bar {
+      text-align: center;
+      margin-top: 34px;
+    }
+    .back-link {
+      display: inline-block;
+      padding: 11px 24px;
+      background: #f1f5f9;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+    .back-link:hover { background: #e2e8f0; }
+    @media (max-width: 680px) {
+      .ch-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 20px 18px;
+      }
+      .ch-thumb {
+        width: 140px;
+        height: 140px;
+        margin: 0 auto;
+      }
+      .ch-meta, .ch-actions {
+        justify-content: center;
+      }
+    }
+  </style>
 </head>
-<body data-aos-delay="0" data-aos-duration="1000" data-aos-easing="ease">
-<header>
-<div class="logo">
-<a href="index.html"><img alt="High Rabbit Logo" class="" src="assets/logo.png"/></a>
-</div>
-<nav>
-<ul>
-<li><a class="" href="index.html#home">홈</a></li>
-<li><a class="" href="index.html#services">주요 사업</a></li>
-<li><a class="" href="index.html#about">회사 소개</a></li>
-<li><a class="" href="index.html#contact">오시는 길</a></li>
-<li><a class="nav-youtube" href="https://www.youtube.com/@HA-x4f" rel="noopener noreferrer" target="_blank"><svg viewbox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.507 9.388.507 9.388.507s7.518 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>히스 아카이브</a></li>
-<li><a class="nav-youtube nav-algo" href="https://www.youtube.com/@Algorhythm_Music3" rel="noopener noreferrer" target="_blank"><svg viewbox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.507 9.388.507 9.388.507s7.518 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>알고리듬</a></li>
-<li><a class="nav-youtube" href="https://www.youtube.com/channel/UCZXLtN4TpRFKhObOzaxytZw" rel="noopener noreferrer" target="_blank" style="color: #eab308;"><svg viewbox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.507 9.388.507 9.388.507s7.518 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>알고리듬 카페</a></li>
-</ul>
-<div class="lang-switch">
-    <button class="lang-btn active" data-lang="ko" onclick="changeLang('ko')">KR</button>
-    <button class="lang-btn" data-lang="en" onclick="changeLang('en')">EN</button>
-</div>
-</nav>
-</header>
-<section class="media-hero">
-<div class="aos-init aos-animate" data-aos="fade-down">
-<span class="subtitle" style="color: #00ffcc;">MEDIA CONTENT</span>
-<h1 class="" style="font-size: 3.5rem; font-family: 'Montserrat', sans-serif; margin-top: 1rem;" data-i18n="media_hero_title">독창적인 미디어의 세계</h1>
-</div>
-</section>
-<section class="channel-info" style="padding-bottom: 50px;">
-<div class="channel-image aos-init aos-animate" data-aos="fade-right">
-<img alt="히스 아카이브 심볼" class="" src="assets/hiss_archive.jpg"/>
-</div>
-<div class="channel-text aos-init aos-animate" data-aos="fade-left">
-<div class="youtube-badge">YOUTUBE CHANNEL</div>
-<h2 class="" data-i18n="media_issue_title">히스 아카이브</h2>
-<p class="" data-i18n="media_issue_desc1">세상의 복잡한 이슈를 명쾌하게 풀어내고, 꼭 알아야 할 상식을 재미있게 전달합니다. 유한회사 하이래빗이 야심차게 준비 중인 첫 번째 유튜브 프로젝트입니다.</p>
-<p class="" data-i18n="media_issue_desc2">지적인 호기심을 채워줄 고품격 콘텐츠를 곧 만나보실 수 있습니다.</p>
-<div style="display: flex; gap: 15px; margin-top: 2rem; flex-wrap: wrap;">
-<a class="cta-button youtube-cta" href="https://www.youtube.com/@HA-x4f" rel="noopener noreferrer" style="margin-top: 0;" target="_blank">
-<svg fill="currentColor" style="width: 20px; height: 20px;" viewbox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.507 9.388.507 9.388.507s7.518 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
-<span data-i18n="btn_visit_yt">유튜브 채널 방문하기</span>
-                </a>
-<a class="cta-button" href="index.html" style="background: var(--primary); box-shadow: 0 4px 14px rgba(0,0,0,0.15); margin-top: 0;" data-i18n="btn_back_home">홈으로 돌아가기</a>
-</div>
-</div>
-</section>
-<section class="channel-info" style="border-top: 1px solid rgba(0, 102, 102, 0.1); padding-top: 50px; padding-bottom: 50px;">
-<div class="channel-text aos-init aos-animate" data-aos="fade-right">
-<div class="youtube-badge" style="background: #8b5cf6; box-shadow: 0 4px 14px rgba(139, 92, 246, 0.3);">YOUTUBE CHANNEL</div>
-<h2 class="" data-i18n="media_algo_title">알고리듬 (Algorhythm)</h2>
-<p class="" data-i18n="media_algo_desc1">바쁜 일상 속, 마음을 평온하게 채워주는 감성적인 로파이(Lo-Fi) 음악과 감각적인 힐링 비주얼 아트워크를 선보입니다. 하이래빗이 직접 작곡하고 합성한 고품질 BGM 메들리를 제공합니다.</p>
-<p class="" data-i18n="media_algo_desc2">잔잔한 휴식과 집중이 필요할 때, 하이래빗의 음악 콘텐츠로 힐링해 보세요.</p>
-<div style="display: flex; gap: 15px; margin-top: 2rem; flex-wrap: wrap;">
-<a class="cta-button youtube-algo-cta" href="https://www.youtube.com/@Algorhythm_Music3" rel="noopener noreferrer" style="margin-top: 0;" target="_blank">
-<svg fill="currentColor" style="width: 20px; height: 20px;" viewbox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.507 9.388.507 9.388.507s7.518 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
-<span data-i18n="btn_visit_yt">유튜브 채널 방문하기</span>
-                </a>
-<a class="cta-button" href="index.html" style="background: var(--primary); box-shadow: 0 4px 14px rgba(0,0,0,0.15); margin-top: 0;" data-i18n="btn_back_home">홈으로 돌아가기</a>
-</div>
-</div>
-<div class="channel-image aos-init aos-animate" data-aos="fade-left">
-<img alt="알고리듬 채널 심볼" class="" src="assets/algorhythm.png"/>
-</div>
-</section>
-<section class="channel-info" style="border-top: 1px solid rgba(0, 102, 102, 0.1); padding-top: 50px; padding-bottom: 50px;">
-<div class="channel-image aos-init aos-animate" data-aos="fade-right">
-<img alt="알고리듬 카페 심볼" class="" src="assets/algorhythm_cafe.png"/>
-</div>
-<div class="channel-text aos-init aos-animate" data-aos="fade-left">
-<div class="youtube-badge" style="background: #eab308; box-shadow: 0 4px 14px rgba(234, 179, 8, 0.3);">YOUTUBE CHANNEL</div>
-<h2 class="" data-i18n="pg_algocafe_title">알고리듬 카페</h2>
-<p class="" data-i18n="pg_algocafe_desc1">최고의 분위기를 선사하는 프리미엄 카페 음악 전문 유튜브 채널입니다.</p>
-<p class="" data-i18n="pg_algocafe_desc2">지금 바로 방문해서 감미로운 카페 음악을 감상해 보세요!</p>
-<div style="display: flex; gap: 15px; margin-top: 2rem; flex-wrap: wrap;">
-<a class="cta-button youtube-cta" href="https://www.youtube.com/channel/UCZXLtN4TpRFKhObOzaxytZw" rel="noopener noreferrer" style="margin-top: 0; background: #eab308; box-shadow: 0 4px 14px rgba(234, 179, 8, 0.3);" target="_blank">
-<svg fill="currentColor" style="width: 20px; height: 20px;" viewbox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.507 9.388.507 9.388.507s7.518 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
-<span data-i18n="btn_visit_yt">유튜브 채널 방문하기</span>
-                </a>
-<a class="cta-button" href="index.html" style="background: var(--primary); box-shadow: 0 4px 14px rgba(0,0,0,0.15); margin-top: 0;" data-i18n="btn_back_home">홈으로 돌아가기</a>
-</div>
-</div>
-</section>
-<footer>
+<body>
+  <header>
+    <div class="logo">
+      <a href="index.html"><img alt="High Rabbit Logo" src="assets/logo.png"/></a>
+    </div>
+    <nav>
+      <ul>
+        <li>
+          <a class="nav-shop-cta" href="shop.html" style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.15;padding:5px 12px;">
+            <span>🎵 음악 USB</span>
+            <span style="font-size:0.65rem;font-weight:600;opacity:0.92;margin-top:2px;white-space:nowrap;">AI 카페 음악 · 드라이빙 음악</span>
+          </a>
+        </li>
+        <li><a href="index.html#home">홈</a></li>
+        <li><a href="index.html#playground">24시 AI 놀이터</a></li>
+        <li><a href="index.html#services" style="color:#2563eb;font-weight:800;">주요 사업</a></li>
+        <li><a href="index.html#contact">문의</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<div class="footer-info">
-<p><strong data-i18n="footer_company">유한회사 하이래빗</strong></p>
-<p class="">© 2026 High Rabbit. All rights reserved.</p>
-</div>
-</footer>
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script src="lang.js"></script>
-<script>
-        AOS.init({
-            duration: 1000,
-            once: true
-        });
-    </script>
+  <section class="sub-hero">
+    <span class="sub-hero-pill">MEDIA CONTENT · 5 OFFICIAL CHANNELS</span>
+    <h1>하이래빗 미디어 콘텐츠</h1>
+    <p>한국과 글로벌을 아우르는 다큐멘터리 아카이브와 자체 제작 AI 음악 채널을 직접 기획·운영합니다.</p>
+  </section>
 
+  <main class="sub-wrap">
+    <div class="ch-list">
+      <!-- 1. 히스 아카이브 -->
+      <article class="ch-card featured">
+        <img class="ch-thumb" src="assets/his_archive_2026.jpg" alt="히스 아카이브"/>
+        <div class="ch-body">
+          <div class="ch-meta">
+            <span class="ch-badge">주력 · 다큐멘터리</span>
+          </div>
+          <h2>히스 아카이브 (His Archive)</h2>
+          <p>생존공학, 특수부대, 현대 밀리터리와 역사의 결정적 순간을 밀도 높은 영상미와 고증으로 풀어내는 하이래빗 대표 다큐멘터리 채널입니다.</p>
+          <div class="ch-actions">
+            <a class="ch-btn yt" href="https://www.youtube.com/@HA-x4f" target="_blank" rel="noopener noreferrer">▶ 유튜브 채널 방문</a>
+          </div>
+        </div>
+      </article>
 
-</body></html>
+      <!-- 2. 휴먼 아카이브 -->
+      <article class="ch-card">
+        <img class="ch-thumb" src="assets/human_archive.jpg" alt="휴먼 아카이브"/>
+        <div class="ch-body">
+          <div class="ch-meta">
+            <span class="ch-badge human">인류사 · 뇌과학 · 문화</span>
+          </div>
+          <h2>휴먼 아카이브 (Human Archive)</h2>
+          <p>인류의 진화, 뇌과학, 미식, 문명 속에 숨겨진 흥미로운 비밀과 인간 본연의 이야기를 깊이 있게 탐구하는 지식 아카이브 채널입니다.</p>
+          <div class="ch-actions">
+            <a class="ch-btn yt" href="https://www.youtube.com/@HumanArchive_KR" target="_blank" rel="noopener noreferrer">▶ 유튜브 채널 방문</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. COMBAT IRON -->
+      <article class="ch-card">
+        <img class="ch-thumb" src="assets/combat_iron.jpg" alt="COMBAT IRON"/>
+        <div class="ch-body">
+          <div class="ch-meta">
+            <span class="ch-badge global">Global US · Military</span>
+          </div>
+          <h2>COMBAT IRON</h2>
+          <p>전 세계 시청자를 대상으로 전차·전함·전투기·잠수함 등 현대 무기 체계와 전장의 공학을 영문으로 선보이는 글로벌 밀리터리 다큐 채널입니다.</p>
+          <div class="ch-actions">
+            <a class="ch-btn yt" href="https://www.youtube.com/@CombatIron" target="_blank" rel="noopener noreferrer">▶ 유튜브 채널 방문</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. 알고리듬 -->
+      <article class="ch-card featured">
+        <img class="ch-thumb" src="assets/algorhythm.png" alt="알고리듬"/>
+        <div class="ch-body">
+          <div class="ch-meta">
+            <span class="ch-badge music">주력 · 트로트 / 발라드</span>
+          </div>
+          <h2>알고리듬 (Algorhythm)</h2>
+          <p>장거리 운전의 피로를 날리는 신나는 트로트와 감성 발라드를 자체 기획·제작하는 공식 음악 채널로, 차량용 드라이빙 음악 USB와 연동됩니다.</p>
+          <div class="ch-actions">
+            <a class="ch-btn yt" href="https://www.youtube.com/@Algorhythm_Music3" target="_blank" rel="noopener noreferrer">▶ 유튜브 채널 방문</a>
+            <a class="ch-btn shop" href="shop.html?product=hr-drv-001">🚗 드라이빙 USB 보기</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. 알고리듬 카페 -->
+      <article class="ch-card">
+        <img class="ch-thumb" src="assets/algorhythm_cafe.png" alt="알고리듬 카페"/>
+        <div class="ch-body">
+          <div class="ch-meta">
+            <span class="ch-badge cafe">카페 · 매장 BGM</span>
+          </div>
+          <h2>알고리듬 카페 (Algorhythm Cafe)</h2>
+          <p>카페·매장·오피스·독서 공간에 어울리는 경쾌한 모닝 라운지와 잔잔한 힐링 BGM을 선보이는 채널로, 238곡 매장용 음악 USB와 연동됩니다.</p>
+          <div class="ch-actions">
+            <a class="ch-btn yt" href="https://www.youtube.com/channel/UCZXLtN4TpRFKhObOzaxytZw" target="_blank" rel="noopener noreferrer">▶ 유튜브 채널 방문</a>
+            <a class="ch-btn shop" href="shop.html?product=hr-caf-001">☕ 카페·매장 USB 보기</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="back-bar">
+      <a class="back-link" href="index.html">← 하이래빗 홈으로 돌아가기</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-info">
+      <p><strong>유한회사 하이래빗</strong> | 대표: 김효이 | 사업자등록번호: 170-81-04056</p>
+      <p>© 2026 High Rabbit Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,233 +1,289 @@
 <!DOCTYPE html>
-<html lang="ko"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>소프트웨어 개발 | 유한회사 하이래빗</title>
-<meta content="index, follow" name="robots"/>
-<meta content="하이래빗의 혁신적인 소프트웨어 개발 프로젝트. 모바일 게임 '뽕뽕비행기'를 포함한 최신 IT 기술 솔루션을 확인하세요." name="description"/>
-<meta content="하이래빗, 소프트웨어 개발, 모바일 게임, 뽕뽕비행기, IT 솔루션, 게임 개발" name="keywords"/>
-<link href="https://high-rabbitltd.com/software.html" rel="canonical"/>
-<link href="style.css" rel="stylesheet"/>
-<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
-<style>
-        :root {
-            --primary-page: #2c3e50; /* CI Option 6 Style */
-            --secondary-page: #34495e;
-        }
-        
-        .software-hero {
-            padding: 100px 8%;
-            background: linear-gradient(135deg, #1a1a1a 0%, #2c3e50 100%);
-            color: white;
-            text-align: center;
-        }
-
-        .game-info {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 60px;
-            padding: 100px 8%;
-            align-items: center;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .game-image img {
-            width: 100%;
-            border-radius: 30px;
-            box-shadow: 0 30px 60px rgba(0,0,0,0.3);
-            border: 1px solid rgba(255,255,255,0.1);
-        }
-
-        .game-text h2 {
-            font-size: 3rem;
-            font-family: 'Montserrat', sans-serif;
-            margin-bottom: 1.5rem;
-            color: var(--primary-page);
-        }
-
-        .game-text p {
-            font-size: 1.2rem;
-            color: #475569;
-            margin-bottom: 2rem;
-            line-height: 1.8;
-        }
-
-        .launch-badge {
-            display: inline-block;
-            background: #4285F4; /* Google Play Blue */
-            color: white;
-            padding: 10px 20px;
-            border-radius: 50px;
-            font-weight: 700;
-            margin-bottom: 1rem;
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 30px;
-            margin-top: 40px;
-        }
-
-        .feature-item {
-            background: #f8fafc;
-            padding: 30px;
-            border-radius: 20px;
-            text-align: center;
-        }
-
-        .feature-item i {
-            font-size: 2.5rem;
-            margin-bottom: 15px;
-            display: block;
-        }
-
-        @media (max-width: 992px) {
-            .game-info {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-            .features-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>소프트웨어 개발 | 유한회사 하이래빗</title>
+  <meta content="index, follow" name="robots"/>
+  <meta content="음성 메모&캘린더, 말로하는 꿈풀이, 뿅뿅비행기 — 유한회사 하이래빗이 개발·출시한 AI 앱과 모바일 게임을 소개합니다." name="description"/>
+  <link href="https://high-rabbitltd.com/software.html" rel="canonical"/>
+  <link href="style.css?v=20261215m1" rel="stylesheet"/>
+  <style>
+    .sub-hero {
+      padding: 46px 6% 36px;
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+      text-align: center;
+    }
+    .sub-hero-pill {
+      display: inline-block;
+      background: rgba(59, 130, 246, 0.22);
+      border: 1px solid rgba(147, 197, 253, 0.5);
+      color: #bfdbfe;
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      margin-bottom: 10px;
+    }
+    .sub-hero h1 {
+      font-size: clamp(1.55rem, 3vw, 2.2rem);
+      font-weight: 900;
+      margin-bottom: 8px;
+      letter-spacing: -0.5px;
+    }
+    .sub-hero p {
+      color: #cbd5e1;
+      font-size: 0.94rem;
+      max-width: 640px;
+      margin: 0 auto;
+      line-height: 1.55;
+    }
+    .sub-wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .app-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .app-card {
+      display: grid;
+      grid-template-columns: 184px 1fr;
+      gap: 24px;
+      align-items: center;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 18px;
+      padding: 22px 24px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .app-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
+    }
+    .app-card.featured {
+      border-color: #93c5fd;
+      background: linear-gradient(180deg, #ffffff 0%, #eff6ff 100%);
+    }
+    .app-thumb {
+      width: 184px;
+      height: 184px;
+      border-radius: 20px;
+      object-fit: cover;
+      display: block;
+      box-shadow: 0 8px 18px rgba(15, 23, 42, 0.14);
+    }
+    .app-badges {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .app-badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: #ffffff;
+      background: #2563eb;
+    }
+    .app-badge.green { background: #059669; }
+    .app-badge.purple { background: #7c3aed; }
+    .app-badge.amber { background: #d97706; }
+    .app-body h2 {
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: #0f172a;
+      margin: 0 0 8px;
+    }
+    .app-body p {
+      font-size: 0.93rem;
+      color: #475569;
+      line-height: 1.58;
+      margin: 0 0 12px;
+    }
+    .app-chips {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .app-chips span {
+      background: #f1f5f9;
+      color: #334155;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .app-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .app-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-size: 0.86rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: opacity 0.18s;
+    }
+    .app-btn:hover { opacity: 0.9; }
+    .app-btn.play { background: #0f172a; color: #ffffff; }
+    .app-btn.web { background: #2563eb; color: #ffffff; }
+    .app-btn.web.purple { background: #7c3aed; }
+    .app-btn.web.amber { background: #f59e0b; color: #0f172a; }
+    .app-btn.sub { background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; }
+    .back-bar {
+      text-align: center;
+      margin-top: 34px;
+    }
+    .back-link {
+      display: inline-block;
+      padding: 11px 24px;
+      background: #f1f5f9;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+    .back-link:hover { background: #e2e8f0; }
+    @media (max-width: 680px) {
+      .app-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 20px 18px;
+      }
+      .app-thumb {
+        width: 148px;
+        height: 148px;
+        margin: 0 auto;
+      }
+      .app-badges, .app-chips, .app-actions {
+        justify-content: center;
+      }
+    }
+  </style>
 </head>
-<body data-aos-delay="0" data-aos-duration="1000" data-aos-easing="ease">
-<header>
-<div class="logo">
-<a href="index.html"><img alt="High Rabbit Logo" class="" src="assets/logo.png"/></a>
-</div>
-<nav>
-<ul>
-<li><a class="" href="index.html#home">홈</a></li>
-<li><a class="" href="index.html#services">주요 사업</a></li>
-<li><a class="" href="index.html#about">회사 소개</a></li>
-<li><a class="" href="index.html#contact">오시는 길</a></li>
-<li><a class="nav-youtube" href="https://www.youtube.com/@HA-x4f" rel="noopener noreferrer" target="_blank"><svg viewbox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.507 9.388.507 9.388.507s7.518 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>히스 아카이브</a></li>
-<li><a class="nav-youtube nav-algo" href="https://www.youtube.com/@Algorhythm_Music3" rel="noopener noreferrer" target="_blank"><svg viewbox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.507 9.388.507 9.388.507s7.518 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>알고리듬</a></li>
-</ul>
-<div class="lang-switch">
-    <button class="lang-btn active" data-lang="ko" onclick="changeLang('ko')">KR</button>
-    <button class="lang-btn" data-lang="en" onclick="changeLang('en')">EN</button>
-</div>
-</nav>
-</header>
-<section class="software-hero">
-<div class="aos-init aos-animate" data-aos="fade-down">
-<span class="subtitle" style="color: #4285F4;">SOFTWARE DEVELOPMENT</span>
-<h1 class="" style="font-size: 3.5rem; font-family: 'Montserrat', sans-serif; margin-top: 1rem;" data-i18n="sw_hero_title">미래를 설계하는 기술력</h1>
-</div>
-</section>
-<section class="game-info">
-<div class="game-image aos-init aos-animate" data-aos="zoom-in">
-<img alt="뽕뽕비행기 게임 화면" class="" src="assets/game_preview.jpg"/>
-</div>
-<div class="game-text aos-init aos-animate" data-aos="fade-left">
-<div style="display: flex; gap: 10px; margin-bottom: 1rem; flex-wrap: wrap;">
-<div class="launch-badge" style="background: #e11d48; margin-bottom: 0;" data-i18n="badge_review">스토어 심사 중 (In Review)</div>
-<div class="launch-badge" style="background: #10b981; margin-bottom: 0;" data-i18n="badge_web">웹 버전 플레이 가능</div>
-</div>
-<h2 class="" style="font-size: 42px;" data-i18n="pg_bb_title">뽕뽕비행기: 갤럭시 디펜더</h2>
-<p class="" style="font-size: 15.2px;" data-i18n="sw_bb_desc1">유한회사 하이래빗이 선보이는 첫 번째 모바일 게임 프로젝트입니다. 클래식한 슈팅 게임의 재미에 현대적인 감각과 화려한 그래픽을 더했습니다.</p>
-<p class="" style="font-size: 15.2px;" data-i18n="sw_bb_desc2">우주를 침공하는 외계 생명체로부터 은하계를 수호하세요. 하이래빗의 독자적인 게임 엔진 기술이 집약된 몰입감 넘치는 경험을 약속합니다.</p>
-<!-- 다운로드 및 실행 버튼 그룹 -->
-<div class="download-buttons" style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 2rem; align-items: center;">
-<!-- Google Play Badge Button -->
-<a class="play-store-btn" href="https://play.google.com/store/apps/details?id=com.highrabbit.ppairplane" rel="noopener noreferrer" style="display: inline-flex; align-items: center; border-radius: 12px; transition: transform 0.2s, box-shadow 0.2s; border: 1px solid rgba(0,0,0,0.1); overflow: hidden;" target="_blank">
-<img alt="Google Play에서 다운로드" class="" src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" style="height: 60px; width: auto; object-fit: contain;"/>
-</a>
-<!-- Web Play Button -->
-<a class="web-play-btn" href="https://clinquant-rolypoly-16b60f.netlify.app/" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%); color: #111111; text-decoration: none; border-radius: 10px; padding: 10px 20px; font-weight: 800; font-size: 0.95rem; box-shadow: 0 4px 14px rgba(255,193,7,0.4); transition: transform 0.2s, box-shadow 0.2s; height: 50px; border: 1px solid rgba(255,255,255,0.2); font-family: 'Inter', sans-serif;" target="_blank">
-<span class="" style="font-size: 1.3rem;">🎮</span>
-<span style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1.2;">
-<span class="" style="font-size: 0.7rem; font-weight: 600; opacity: 0.8; letter-spacing: 0.5px; text-transform: uppercase;">Instant Web Play</span>
-<span class="" style="font-size: 0.9rem;" data-i18n="btn_web_run">웹 버전 즉시 실행</span>
-</span>
-</a>
-</div>
-<!-- Web Version Audio Notice -->
-<div class="" style="margin-bottom: 2.5rem; padding: 18px 20px; background: rgba(16, 185, 129, 0.08); border-radius: 12px; border-left: 5px solid rgb(16, 185, 129); font-size: 11.2px; line-height: 1.6; color: rgb(226, 232, 240); max-width: 600px;">
-<strong style="color: #10b981; font-size: 1.05rem; display: block; margin-bottom: 5px;" data-i18n="notice_audio_title">🎵 웹 버전 배경음악 재생 안내</strong><font color="#050505">
-                <span data-i18n="notice_audio_1">현재 웹 버전 게임은 최신 브라우저 정책으로 인해 배경음악이 제한될 수 있습니다.<br/></span>
-                <span data-i18n="notice_audio_2">신나는 배경음악과 효과음이 포함된 <strong>완벽한 100% 플레이</strong>를 원하신다면, 구글 플레이스토어에서 <strong>정식 앱을 다운로드</strong>하여 즐겨주세요!</span>
-            </font></div>
-<div class="features-grid">
-<div class="feature-item">
-<span class="">🚀</span>
-<h4 data-i18n="sw_bb_feat1">다양한 기체</h4>
-</div>
-<div class="feature-item">
-<span class="">💎</span>
-<h4 data-i18n="sw_bb_feat2">업그레이드 시스템</h4>
-</div>
-<div class="feature-item">
-<span class="">👾</span>
-<h4 data-i18n="sw_bb_feat3">강력한 보스전</h4>
-</div>
-</div>
-</div></section>
-<!-- 말로하는 꿈풀이 프로젝트 -->
-<section class="game-info" style="margin-top: -50px;">
-<div class="game-image aos-init aos-animate" data-aos="zoom-in" data-aos-delay="200">
-<img alt="말로하는 꿈풀이 썸네일" class="" src="assets/rabbit_new.jpg" style="background: linear-gradient(135deg, #1a1a25 0%, #2a2a35 100%);"/>
-</div>
-<div class="game-text aos-init aos-animate" data-aos="fade-left" data-aos-delay="300">
-<div style="display: flex; gap: 10px; margin-bottom: 1rem; flex-wrap: wrap;">
-<div class="launch-badge" style="background: #e11d48; margin-bottom: 0;" data-i18n="badge_review">스토어 심사 중 (In Review)</div>
-<div class="launch-badge" style="background: #10b981; margin-bottom: 0;" data-i18n="badge_web">웹 버전 플레이 가능</div>
-</div>
-<h2 class="" style="font-size: 42px;" data-i18n="sw_dream_title">말로하는 꿈풀이 <br>(Global Dream App)</h2>
-<p class="" style="font-size: 15.2px;" data-i18n="sw_dream_desc1">동양의 명리학적 상징과 서양의 심층 심리학(프로이트, 융) 이론을 결합한 10만 건 이상의 빅데이터 기반 프리미엄 해몽 솔루션입니다.</p>
-<p class="" style="font-size: 15.2px;" data-i18n="sw_dream_desc2">음성 인식 지원: 말로 꿈을 이야기하면 해몽해 줍니다. 억눌린 무의식의 상징을 분석하고 현실의 스트레스를 해소하는 전문가 수준의 심리 분석 결과를 만나보세요.</p>
-<div class="download-buttons" style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 2rem; align-items: center;">
-<a class="play-store-btn" href="https://play.google.com/store/apps/details?id=com.highrabbit.dreamapp" rel="noopener noreferrer" style="display: inline-flex; align-items: center; border-radius: 12px; transition: transform 0.2s, box-shadow 0.2s; border: 1px solid rgba(0,0,0,0.1); overflow: hidden;" target="_blank">
-<img alt="Google Play에서 다운로드" class="" src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" style="height: 60px; width: auto; object-fit: contain;"/>
-</a>
-<a class="web-play-btn" href="https://high-rabbitltd.com/dreamapp" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%); color: #ffffff; text-decoration: none; border-radius: 10px; padding: 10px 20px; font-weight: 800; font-size: 0.95rem; box-shadow: 0 4px 14px rgba(139,92,246,0.4); transition: transform 0.2s, box-shadow 0.2s; height: 50px; border: 1px solid rgba(255,255,255,0.2); font-family: 'Inter', sans-serif;" target="_blank">
-<span class="" style="font-size: 1.3rem;">🔮</span>
-<span style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1.2;">
-<span class="" style="font-size: 0.7rem; font-weight: 600; opacity: 0.8; letter-spacing: 0.5px; text-transform: uppercase;">Premium Web App</span>
-<span class="" style="font-size: 0.9rem;" data-i18n="btn_web_connect">웹 버전 즉시 접속</span>
-</span>
-</a>
-</div>
-<div class="features-grid">
-<div class="feature-item">
-<span class="">📚</span>
-<h4 data-i18n="sw_dream_feat1">빅데이터 분석</h4>
-</div>
-<div class="feature-item">
-<span class="">🧠</span>
-<h4 data-i18n="sw_dream_feat2">심층 심리학</h4>
-</div>
-<div class="feature-item">
-<span class="">💎</span>
-<h4 data-i18n="sw_dream_feat3">프리미엄 해석</h4>
-</div>
-</div>
-<div style="margin-top: 50px;">
-<a class="cta-button" href="index.html" style="display: inline-block; padding: 15px 30px; background-color: var(--primary-page); color: white; text-decoration: none; border-radius: 5px; font-weight: bold;" data-i18n="btn_back_home">홈으로 돌아가기</a>
-</div>
-</div>
-</section>
-<footer>
+<body>
+  <header>
+    <div class="logo">
+      <a href="index.html"><img alt="High Rabbit Logo" src="assets/logo.png"/></a>
+    </div>
+    <nav>
+      <ul>
+        <li>
+          <a class="nav-shop-cta" href="shop.html" style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.15;padding:5px 12px;">
+            <span>🎵 음악 USB</span>
+            <span style="font-size:0.65rem;font-weight:600;opacity:0.92;margin-top:2px;white-space:nowrap;">AI 카페 음악 · 드라이빙 음악</span>
+          </a>
+        </li>
+        <li><a href="index.html#home">홈</a></li>
+        <li><a href="index.html#playground">24시 AI 놀이터</a></li>
+        <li><a href="index.html#services" style="color:#2563eb;font-weight:800;">주요 사업</a></li>
+        <li><a href="index.html#contact">문의</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<div class="footer-info">
-<p><strong data-i18n="footer_company">유한회사 하이래빗</strong></p>
-<p class="">© 2026 High Rabbit. All rights reserved.</p>
-</div>
-</footer>
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script src="lang.js"></script>
-<script>
-        AOS.init({
-            duration: 1000,
-            once: true
-        });
-    </script>
-</body></html>
+  <section class="sub-hero">
+    <span class="sub-hero-pill">SOFTWARE DEVELOPMENT · GOOGLE PLAY LIVE</span>
+    <h1>하이래빗 소프트웨어 개발</h1>
+    <p>일상을 편리하고 즐겁게 만드는 AI 음성 앱과 모바일 게임을 직접 개발해 구글 플레이스토어에서 서비스합니다.</p>
+  </section>
+
+  <main class="sub-wrap">
+    <div class="app-list">
+      <!-- 1. 음성 메모&캘린더 -->
+      <article class="app-card featured">
+        <img class="app-thumb" src="assets/voice_calendar.jpg" alt="음성 메모&캘린더"/>
+        <div class="app-body">
+          <div class="app-badges">
+            <span class="app-badge">신규 정식 출시</span>
+            <span class="app-badge green">AI 음성 생산성</span>
+          </div>
+          <h2>음성 메모&amp;캘린더</h2>
+          <p>타이핑 없이 말만 하면 AI가 날짜·시간·할 일을 자동 인식해 달력에 깔끔하게 정리해 주는 스마트 음성 캘린더 앱입니다.</p>
+          <div class="app-chips">
+            <span>🎙️ 원터치 음성 기록</span>
+            <span>📅 날짜·일정 자동 분류</span>
+            <span>🔔 한눈에 보는 큰 글씨 달력</span>
+          </div>
+          <div class="app-actions">
+            <a class="app-btn play" href="https://play.google.com/store/apps/details?id=com.highrabbit.voicecalendarpro" target="_blank" rel="noopener noreferrer">▶ Google Play 다운로드</a>
+            <a class="app-btn sub" href="privacy-voice-calendar.html">개인정보처리방침</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. 말로하는 꿈풀이 -->
+      <article class="app-card">
+        <img class="app-thumb" src="assets/rabbit_new.jpg" alt="말로하는 꿈풀이"/>
+        <div class="app-body">
+          <div class="app-badges">
+            <span class="app-badge purple">정식 출시</span>
+            <span class="app-badge green">웹 · 앱 지원</span>
+          </div>
+          <h2>말로하는 꿈풀이</h2>
+          <p>기억나는 꿈을 말로 들려주면 동양 명리학과 서양 심리학 데이터를 바탕으로 즉시 해몽과 오늘의 조언을 전해 드립니다.</p>
+          <div class="app-chips">
+            <span>🗣️ 음성 인식 꿈 입력</span>
+            <span>🔮 동·서양 빅데이터 해몽</span>
+            <span>✨ 간편 웹 체험 지원</span>
+          </div>
+          <div class="app-actions">
+            <a class="app-btn play" href="https://play.google.com/store/apps/details?id=com.highrabbit.dreamapp" target="_blank" rel="noopener noreferrer">▶ Google Play 다운로드</a>
+            <a class="app-btn web purple" href="https://high-rabbitltd.com/dreamapp" target="_blank" rel="noopener noreferrer">🔮 웹 버전 실행</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. 뿅뿅비행기 -->
+      <article class="app-card">
+        <img class="app-thumb" src="assets/bbyong_new.jpg" alt="뿅뿅비행기"/>
+        <div class="app-body">
+          <div class="app-badges">
+            <span class="app-badge amber">정식 출시</span>
+            <span class="app-badge green">웹 · 앱 지원</span>
+          </div>
+          <h2>뿅뿅비행기 : 갤럭시 디펜더</h2>
+          <p>클래식 아케이드 슈팅의 쾌감에 다양한 기체 업그레이드와 박진감 넘치는 보스전을 더한 모바일 슈팅 게임입니다.</p>
+          <div class="app-chips">
+            <span>🚀 다양한 기체</span>
+            <span>💎 무기 업그레이드</span>
+            <span>👾 강력한 보스전</span>
+          </div>
+          <div class="app-actions">
+            <a class="app-btn play" href="https://play.google.com/store/apps/details?id=com.highrabbit.ppairplane" target="_blank" rel="noopener noreferrer">▶ Google Play 다운로드</a>
+            <a class="app-btn web amber" href="https://clinquant-rolypoly-16b60f.netlify.app/" target="_blank" rel="noopener noreferrer">🎮 웹 버전 플레이</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="back-bar">
+      <a class="back-link" href="index.html">← 하이래빗 홈으로 돌아가기</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-info">
+      <p><strong>유한회사 하이래빗</strong> | 대표: 김효이 | 사업자등록번호: 170-81-04056</p>
+      <p>© 2026 High Rabbit Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
