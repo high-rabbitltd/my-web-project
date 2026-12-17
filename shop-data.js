@@ -124,6 +124,7 @@ window.HIRABBIT_PRODUCTS = [
     youtubeChannelLabel: '유튜브 [알고리듬 카페] 채널에서 전체 감상',
     bullets: [
       { strong: '초대용량 238곡 (약 12시간)', text: '01_경쾌한 모닝·라운지(77곡) + 02_잔잔한 힐링·카페(161곡)' },
+      { strong: '유튜브 전곡 미리듣기', text: '구매 전 유튜브 [알고리듬 카페] 채널에서 수록된 매장 음악을 직접 미리 들어보실 수 있습니다' },
       { strong: '매장 저작권 · 구독료 ZERO', text: '100% 하이래빗 자체 제작 음원으로 카페·미용실·병원·오피스 안심 재생' },
       { strong: '방송급 마스터링', text: '전곡 -14 LUFS 볼륨 평준화 · MP3 320kbps 고음질' },
       { strong: 'USB-A·C 듀얼 일체형', text: 'FAT32 포맷 · KC인증 정품 16GB 메탈 바디 — POS기·PC·스피커·TV·차량 바로 호환' }
