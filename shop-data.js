@@ -91,38 +91,46 @@ window.HIRABBIT_PRODUCTS = [
   },
   {
     id: 'hr-caf-001',
-    sku: 'HR-CAF-001',
+    sku: 'HR-CAF-002',
     vol: 'Vol.01',
     releaseDate: '2026.12 발매',
     category: 'cafe',
     categoryLabel: '카페·매장 음악 USB',
     badges: [
-      { text: '대용량 · 237곡', tone: 'gold' },
-      { text: '저작권 안심', tone: 'green' },
-      { text: '매장·드라이브 겸용', tone: 'navy' }
+      { text: '대용량 · 238곡', tone: 'gold' },
+      { text: '무료배송', tone: 'green' },
+      { text: 'USB-A·C 듀얼 일체형', tone: 'navy' }
     ],
-    title: '알고리듬 카페·매장 BGM 음악 USB Vol.01 (237곡)',
-    shortTitle: '카페·매장 BGM USB Vol.01 (237곡)',
-    subtitle: '유튜브 [알고리듬 카페]의 237곡을 저작권 걱정 없이 매장·차량에서 논스톱 재생',
-    trackCount: 237,
-    price: 0,
-    priceLabel: '별도 문의 / 예약',
-    origPrice: 0,
-    shipping: '무료배송 · 맞춤 상담 지원',
-    thumb: 'assets/algorhythm_cafe.png',
-    detailImages: [],
-    naverProductUrl: 'https://smartstore.naver.com/highrabbit/products/13952320297',
+    title: '알고리듬 카페·매장 BGM 음악 USB Vol.01 (238곡)',
+    shortTitle: '카페·매장 BGM USB Vol.01 (238곡)',
+    subtitle: '매달 나가는 매장 음악 구독료·광고 끊김, 이제 USB 하나로 평생 끝! 저작권 걱정 없이 238곡 약 12시간 논스톱 재생.',
+    trackCount: 238,
+    price: 34900,
+    origPrice: 49000,
+    shipping: '무료배송 · 평일 순차 출고',
+    thumb: 'assets/usb_cafe_thumb.jpg',
+    detailImages: [
+      {
+        src: 'assets/usb_cafe_detail1.jpg',
+        alt: '알고리듬 카페·매장 BGM 음악 USB Vol.01 핵심 혜택 및 안내'
+      },
+      {
+        src: 'assets/usb_cafe_detail2.jpg',
+        alt: '알고리듬 카페·매장 BGM 음악 USB Vol.01 238곡 폴더 구성 및 제품 사양'
+      }
+    ],
+    naverProductUrl: 'https://smartstore.naver.com/highrabbit/products/13957640106',
     youtubeChannelUrl: 'https://www.youtube.com/channel/UCZXLtN4TpRFKhObOzaxytZw',
     youtubeChannelLabel: '유튜브 [알고리듬 카페] 채널에서 전체 감상',
     bullets: [
-      { strong: '초대용량 237곡', text: '01_경쾌한 모닝·라운지(77곡) + 02_잔잔한 힐링·카페(160곡)' },
-      { strong: '매장 저작권 안심', text: '100% 하이래빗 자체 제작 음원으로 카페·음식점·라운지 안심 재생' },
-      { strong: '방송급 마스터링', text: '전곡 -14 LUFS 볼륨 평준화로 하루 종일 편안한 매장 사운드' },
-      { strong: '전 기기 호환', text: 'FAT32 포맷 · 매장 오디오, 블루투스 스피커, 차량 USB 모두 지원' }
+      { strong: '초대용량 238곡 (약 12시간)', text: '01_경쾌한 모닝·라운지(77곡) + 02_잔잔한 힐링·카페(161곡)' },
+      { strong: '매장 저작권 · 구독료 ZERO', text: '100% 하이래빗 자체 제작 음원으로 카페·미용실·병원·오피스 안심 재생' },
+      { strong: '방송급 마스터링', text: '전곡 -14 LUFS 볼륨 평준화 · MP3 320kbps 고음질' },
+      { strong: 'USB-A·C 듀얼 일체형', text: 'FAT32 포맷 · KC인증 정품 16GB 메탈 바디 — POS기·PC·스피커·TV·차량 바로 호환' }
     ],
     folders: [
       { name: '01_경쾌한 모닝 · 라운지', count: '77곡', desc: '오전 오픈 시간과 브런치 타임에 활기를 주는 산뜻한 카페 사운드' },
-      { name: '02_잔잔한 힐링 · 카페', count: '160곡', desc: '오후·저녁 대화와 휴식에 자연스럽게 녹아드는 감성 연주곡' }
+      { name: '02_잔잔한 힐링 · 카페', count: '161곡', desc: '오후·저녁 대화와 휴식에 자연스럽게 녹아드는 감성 연주곡' }
     ],
     previews: [
       {
