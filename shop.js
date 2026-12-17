@@ -154,7 +154,7 @@
 
     // 1. 브레드크럼 + 뒤로가기
     const topBar = el('div', 'detail-topbar');
-    const backBtn = el('button', 'detail-back-btn', '← 전체 음악 USB 목록');
+    const backBtn = el('button', 'detail-back-btn', '🎵 전체 음악 USB 목록 보기 (드라이빙 · AI 카페 음악)');
     backBtn.setAttribute('type', 'button');
     backBtn.addEventListener('click', function () {
       showCatalogView(true);
