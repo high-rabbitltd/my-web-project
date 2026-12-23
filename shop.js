@@ -266,6 +266,17 @@
     });
     ctaStack.appendChild(buyBtn);
 
+    if (prod.coupangProductUrl) {
+      const cpBtn = el('a', 'btn-shop-yt', '🚀 쿠팡(Coupang)에서 바로 구매하기');
+      cpBtn.setAttribute('href', prod.coupangProductUrl);
+      cpBtn.setAttribute('target', '_blank');
+      cpBtn.setAttribute('rel', 'noopener noreferrer');
+      cpBtn.style.background = '#346aff';
+      cpBtn.style.color = '#ffffff';
+      cpBtn.style.borderColor = '#346aff';
+      ctaStack.appendChild(cpBtn);
+    }
+
     if (prod.youtubeChannelUrl) {
       const ytBtn = el('a', 'btn-shop-yt', '▶ ' + (prod.youtubeChannelLabel || '유튜브에서 전체 감상'));
       ytBtn.setAttribute('href', prod.youtubeChannelUrl);
@@ -346,7 +357,7 @@
           if (!audioEl.paused) {
             audioEl.pause();
           } else {
-            audioEl.play().catch(function () {});
+            audioEl.play().catch(function () { });
           }
         });
 
@@ -441,6 +452,15 @@
 
     const naverBtn = document.getElementById('naverPayLink');
     naverBtn.setAttribute('href', prod.naverProductUrl || config.naverStoreHomeUrl || 'https://smartstore.naver.com/');
+    const coupangBtn = document.getElementById('coupangPayLink');
+    if (coupangBtn) {
+      if (prod.coupangProductUrl) {
+        coupangBtn.setAttribute('href', prod.coupangProductUrl);
+        coupangBtn.hidden = false;
+      } else {
+        coupangBtn.hidden = true;
+      }
+    }
 
     const bank = config.bankTransfer || {};
     document.getElementById('bankHolderText').textContent = bank.accountHolder || '유한회사 하이래빗';
@@ -556,7 +576,7 @@
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(summary).then(function () {
           copyBtn.textContent = '복사 완료 ✔';
-        }).catch(function () {});
+        }).catch(function () { });
       }
     };
 
