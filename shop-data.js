@@ -47,7 +47,7 @@ window.HIRABBIT_PRODUCTS = [
       }
     ],
     naverProductUrl: 'https://smartstore.naver.com/highrabbit/products/13952320297',
-    coupangProductUrl: 'https://www.coupang.com/vp/products/9883930579',
+    coupangProductUrl: 'https://m.coupang.com/vm/products/9883930579',
     youtubeChannelUrl: 'https://www.youtube.com/@Algorhythm_Music3',
     youtubeChannelLabel: '유튜브 [알고리듬] 채널에서 전체 감상',
     bullets: [
@@ -122,7 +122,7 @@ window.HIRABBIT_PRODUCTS = [
       }
     ],
     naverProductUrl: 'https://smartstore.naver.com/highrabbit/products/13957640106',
-    coupangProductUrl: 'https://www.coupang.com/vp/products/9883930493',
+    coupangProductUrl: 'https://m.coupang.com/vm/products/9883930493',
     youtubeChannelUrl: 'https://www.youtube.com/channel/UCZXLtN4TpRFKhObOzaxytZw',
     youtubeChannelLabel: '유튜브 [알고리듬 카페] 채널에서 전체 감상',
     bullets: [
